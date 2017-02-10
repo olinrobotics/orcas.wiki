@@ -20,6 +20,6 @@ Follow instructions from this video: https://www.youtube.com/watch?v=siJoON6hgq4
 
 * Set up SD card with these instructions: https://github.com/olinrobotics/olinrobotics.github.io/wiki/Setting-up-the-SD-Card.
 * Plugged in mouse, keyboard, screen, and ethernet then plugged in power. Note sometimes it fails to boot or boots incorrectly. If this happens, restart.
-* Set up ROS on the odroid using these instructions: https://github.com/olinrobotics/olinrobotics.github.io/wiki/Odroid-and-ROS. Note: check to make sure there is an opt folder in / before installing ROS. To get there ''cd..'' twice from ''~''
+* Set up ROS on the odroid using these instructions: https://github.com/olinrobotics/olinrobotics.github.io/wiki/Odroid-and-ROS. Note: check to make sure there is an opt folder in / before installing ROS. To get there `cd..` twice from ''~''
 
 # Serial Communication from Odroid to Pixhawk
