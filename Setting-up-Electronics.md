@@ -18,8 +18,12 @@ Follow instructions from this video: https://www.youtube.com/watch?v=siJoON6hgq4
 
 # Setting up Odroid
 
+Date Modified: 2.10.17
+
 * Set up SD card (now called ORCASD) with these instructions: https://github.com/olinrobotics/olinrobotics.github.io/wiki/Setting-up-the-SD-Card.
 * Plugged in mouse, keyboard, screen, and ethernet then plugged in power. Note sometimes it fails to boot or boots incorrectly. If this happens, restart.
 * Set up ROS on the odroid using these instructions: https://github.com/olinrobotics/olinrobotics.github.io/wiki/Odroid-and-ROS. Note: check to make sure there is an opt folder in `/` before installing ROS. To get there `cd..` twice from `~`
+* Created a ROS catkin workspace using http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment.
+* Install QGroundControl (see above instructions)
 
 # Serial Communication from Odroid to Pixhawk
