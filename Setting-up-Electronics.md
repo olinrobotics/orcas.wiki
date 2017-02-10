@@ -1,0 +1,25 @@
+# Setting up Pixhawk with Ardusub
+
+Date Modified: 2.5.17
+
+Download and open QGroundControl - https://donlakeflyer.gitbooks.io/qgroundcontrol-user-guide/content/download_and_install.html.
+
+Format SD card (now called ORCASSD2) and insert it into pixhawk.
+
+Connect the pixhawk to your laptop using a micro usb to usb cable. 
+
+Download firmware and parameter files from: http://ardusub.com/firmware/#firmware.
+
+Follow instructions from this video: https://www.youtube.com/watch?v=siJoON6hgq4.
+* Open QGroundControl and install custom firmware by choosing file you dowloaded from ardusub.
+* Set parameter files by choosing the file you downloaded from the ardusub website.
+* Reverse motor direction for motors 3 and 6.
+* Under sensors set autopilot orientation to be roll90 and do calibration.
+
+# Setting up Odroid
+
+* Set up SD card with these instructions: https://github.com/olinrobotics/olinrobotics.github.io/wiki/Setting-up-the-SD-Card.
+* Plugged in mouse, keyboard, screen, and ethernet then plugged in power. Note sometimes it fails to boot or boots incorrectly. If this happens, restart.
+* Set up ROS on the odroid using these instructions: https://github.com/olinrobotics/olinrobotics.github.io/wiki/Odroid-and-ROS. Note: check to make sure there is an opt folder in / before installing ROS. To get there ''cd..'' twice from ''~''
+
+# Serial Communication from Odroid to Pixhawk
