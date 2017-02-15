@@ -26,4 +26,12 @@ Date Modified: 2.10.17
 * Created a ROS catkin workspace using http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment.
 * Install QGroundControl (see above instructions)
 
+# Setting up Raspberry Pi
+
+Date Modified: 2.14.17
+
+* Downloaded Raspbian onto SD card using zip file from: https://www.raspberrypi.org/downloads/raspbian/.
+* Inserted SD card into Raspi and connected Raspi to monitor, keyboard, ethernet, power source, and a mouse.
+* Followed instructions under command line setup on: http://ardusub.com/raspi-setup/.
+
 # Serial Communication from Odroid to Pixhawk
