@@ -7,7 +7,7 @@ The T-200 has three wires that connect to the ESC (electronic speed control) via
 
 2. Connect T-200 to ESC <br>
 The ESC used by ORCAS as of the last update of this wiki page is the 30A AfroESC, as bought off of the Blue Robotics website, seen here - https://www.bluerobotics.com/store/thrusters/besc-30-r1/
-To connect the ESC, read the Installation section of the documentation here - http://docs.bluerobotics.com/thrusters/t200/ <br>
+To connect the ESC, plug the wires with male bullet plug connectors on the thruster to the wires with female bullet plug connectors on the ESC. The colors don't matter. For more information, read the Installation section of the documentation here - http://docs.bluerobotics.com/thrusters/t200/ <br>
 
 3. Connect ESC to Battery <br>
 A good battery to test the thruster is a 12.6 V LiPo battery used by many of the lab's drones [INSERT PICTURE]. To connect to this battery, plug the male bullet plugs into the holes in the battery connector, making sure to plug in ground first. WARNING: DO NOT PLUG IN POWER UNTIL THE T-200 IS MOUNTED ON A TEST RIG AND SUBMERSED IN WATER! The T-200 is lubricated directly by water, and running it in the air can damage it. <br>
