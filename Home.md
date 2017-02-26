@@ -8,7 +8,7 @@ Welcome to the orcas wiki!
 * Useful Markdown link: http://rmarkdown.rstudio.com/authoring_basics.html
 * To add an image:
  * Place image file in images folder in code folder
- * Syntax: `![free willie image caption](free_willie.jpg)` <br />
-![free willie image caption](free_willie.jpg)
+ * Syntax: `![free willie image caption](images/free_willie.jpg)` <br />
+![free willie image caption](images/free_willie.jpg)
 * Make sure you include a date along with the documentation (i.e. Date Modified: 2.5.17)
 * Commit changes and save the page
