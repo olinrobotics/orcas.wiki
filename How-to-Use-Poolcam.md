@@ -20,5 +20,7 @@ The LPB Poolcam is a [Grasshopper camera](https://www.ptgrey.com/grasshopper-1-4
 2. Search "flycap"
 
 ##TroubleShooting
+* Raw Documentation created by Henry Rachootin (Class of 2020) during 2017 Spring Semester as part of ORS is placed in the repo for this wiki
+ * To access, clone the wiki repository using the link to the right --->
 * Ubuntu Software Center gives the error: "No items match "flycap"
  * *unresolved*
