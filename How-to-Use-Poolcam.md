@@ -1,5 +1,5 @@
 ##Description
-The LPB Poolcam is a [Blackfly 2 camera](https://www.ptgrey.com/blackfly-23-mp-color-gige-vision-poe-sony-imx136-camera) mounted above the testing pool in the Large Project Building (LPB). It can be used for computer vision projects, taking test footage of vehicles when running vehicle tests in the pool, or other camera-related projects.The camera is an ethernet camera, over which both power and information run. A gray cable runs from the camera down to the workstation beside the pool and into a black power box. This gives the camera power directly from an outlet without pulling from the computer. Plugged into the black box is a yellow ethernet cable that plugs into a computer for analysis.
+The LPB Poolcam is a [Grasshopper camera](https://www.ptgrey.com/grasshopper-1-4-mp-mono-firewire-1394b-sony-icx267-camera) mounted above the testing pool in the Large Project Building (LPB). It can be used for computer vision projects, taking test footage of vehicles when running vehicle tests in the pool, or other camera-related projects.The camera is an ethernet camera, over which both power and information run. A gray cable runs from the camera down to the workstation beside the pool and into a black power box. This gives the camera power directly from an outlet without pulling from the computer. Plugged into the black box is a yellow ethernet cable that plugs into a computer for analysis.
 
 ##Installing Software
 1. Install flycapture by finding the flycapture2-2.9.3.43-amd64-pkg.tgz file on the Public drive.
@@ -18,5 +18,7 @@ The LPB Poolcam is a [Blackfly 2 camera](https://www.ptgrey.com/blackfly-23-mp-c
 ##Opening FlyCap
 1. Open the Ubuntu Software Center (either through regular application list on Ubuntu or through the terminal command `software-center`)
 2. Search "flycap"
+
 ##TroubleShooting
-* Ubuntu Software Center gives the error: 
+* Ubuntu Software Center gives the error: "No items match "flycap"
+ * *unresolved*
