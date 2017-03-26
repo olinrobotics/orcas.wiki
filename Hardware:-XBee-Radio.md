@@ -1,12 +1,28 @@
-#### Hardware:
+## Hardware:
 * 1X [XBee Radio Arduino Shield](https://www.sparkfun.com/products/12847?gclid=CjwKEAjwh9PGBRCfso2n3ODgvUcSJAAhpW5osXy10xGx8CWdVd5FsGMyRSWp2XkIQlIDqiHFfaVk8xoCTlrw_wcB)
+  * Soldering Kit
+  * Header Pins
 * 2X [XBee Radio Chip](http://www.mouser.com/ProductDetail/Digi-International/XBP9B-XCWT-002/?qs=bzXpJip73spEyMhmjuoP5w%3D%3D&gclid=CjwKEAjwh9PGBRCfso2n3ODgvUcSJAAhpW5oVDqlDysG84re2l3V9UD49cnvlc904QLzBLGSuZqFGhoC5j7w_wcB)
-* 1X XBee Radio USB Adapter
+* 1X [XBee Adapter 3.3V](http://www.gravitech.us/xbeeadapter33v.html)
+* 1X Arduino
+* 1X Computer w/ X-CTU installed
 
-#### Software:
+## Software:
+
+### Arduino Side:
+* Followed these instructions: [XBee Shield Hookup Guide](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
+
+### Computer Side:
 * Download [XTCU Software](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu#productsupport-utilities)
 * Mark file as executable with command `chmod +x (file-name.run)`
 * Run executable with command `sudo ./(file-name.run)`
 * Open application through Desktop with command `sudo ./XCTU.desktop`
+* Follow these instructions: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
+##### Notes:
+* When discovering XBee radio, if XCTU says to reset the radio, short pins 10 and 5 on the Adapter board ([source](https://www.digi.com/support/forum/39380/where-is-a-switch-reset-on-xbee-module))
 
 [Documentation](https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concept/c_90001458-13_start.htm%3FTocPath%3D_____1) on XCTU
+
+### Vocabulary:
+* [UART](https://learn.sparkfun.com/tutorials/serial-communication/uarts): Universal Asynchronous Reciever/Transmitter
+* 
