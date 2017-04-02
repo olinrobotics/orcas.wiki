@@ -18,6 +18,15 @@
 * Run executable with command `sudo ./(file-name.run)`
 * Open application through Desktop with command `sudo ./XCTU.desktop`
 * Follow these instructions: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
+* Radios on Not-the-Remus set to configuration:
+  * Radio 1:
+    * PAN ID: E4
+    * DT (Destination Address): 1
+    * MY (Source Address): 0
+  * Radio 2:
+    * PAN ID: E4
+    * DT (Destination Address): 0
+    * MY (Source Address): 1
 ##### Notes:
 * When discovering XBee radio, if XCTU says to reset the radio, short pins 10 and 5 on the Adapter board ([source](https://www.digi.com/support/forum/39380/where-is-a-switch-reset-on-xbee-module))
 
