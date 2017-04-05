@@ -32,6 +32,8 @@
 
 [Documentation](https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concept/c_90001458-13_start.htm%3FTocPath%3D_____1) on XCTU
 
+### Troubleshooting:
+* [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/)
 ### Vocabulary:
 * [UART](https://learn.sparkfun.com/tutorials/serial-communication/uarts): Universal Asynchronous Reciever/Transmitter
 * 
