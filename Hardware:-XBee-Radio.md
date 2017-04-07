@@ -34,6 +34,7 @@
 
 ### Troubleshooting:
 * [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/)
+* [Topic: XBee Pro Constantly Streaming Data](http://forum.arduino.cc/index.php?topic=239485.15)
 ### Vocabulary:
 * [UART](https://learn.sparkfun.com/tutorials/serial-communication/uarts): Universal Asynchronous Reciever/Transmitter
 * 
