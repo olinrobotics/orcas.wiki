@@ -11,6 +11,7 @@
 
 ### Arduino Side:
 * Followed these instructions: [XBee Shield Hookup Guide](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
+* If constantly recieving data through serial monitor, see Troubleshooting
 
 ### Computer Side:
 * Download [XTCU Software](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu#productsupport-utilities)
@@ -29,12 +30,13 @@
     * MY (Source Address): 1
 ##### Notes:
 * When discovering XBee radio, if XCTU says to reset the radio, short pins 10 and 5 on the Adapter board ([source](https://www.digi.com/support/forum/39380/where-is-a-switch-reset-on-xbee-module))
+* When submerged in a pelican case, the XBee radio communication depth is approximately 2 feet, based on rudimentary testing
 
 [Documentation](https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concept/c_90001458-13_start.htm%3FTocPath%3D_____1) on XCTU
 
 ### Troubleshooting:
-* [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/)
-* [Topic: XBee Pro Constantly Streaming Data](http://forum.arduino.cc/index.php?topic=239485.15)
+* [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/) - A list of possible bugs by some guy named Faludi
+* [Topic: XBee Pro Constantly Streaming Data](http://forum.arduino.cc/index.php?topic=239485.15) - A forum topic about an issue with XBee Pros
 ### Vocabulary:
 * [UART](https://learn.sparkfun.com/tutorials/serial-communication/uarts): Universal Asynchronous Reciever/Transmitter
 * 
