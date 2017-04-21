@@ -25,3 +25,10 @@ The LPB Poolcam is a [Grasshopper camera](https://www.ptgrey.com/grasshopper-1-4
  * To access, clone the wiki repository using the link to the right --->
 * Ubuntu Software Center gives the error: "No items match "flycap"
  * *unresolved*
+
+## Using the Camera
+* Run `roscore` in a terminal
+* List Detected Cameras: `rosrun pointgrey_camera_driver list_cameras`
+* Use the serial number you should see from the above step in place of 'serial' to run camera: `roslaunch pointgrey_camera_driver camera.launch serial:='serial'`
+* To see what you want to subscribe to check: `rostopic list`
+* Run your code which uses the camera
