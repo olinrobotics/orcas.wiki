@@ -14,6 +14,7 @@ The LPB Poolcam is a [Grasshopper camera](https://www.ptgrey.com/grasshopper-1-4
 1. Documentation on installing and using the camera driver for ROS is available on the ROS [pointgrey_camera_driver](http://wiki.ros.org/pointgrey_camera_driver) page.
  * Install: `sudo apt-get install ros-kinetic-pointgrey-camera-driver`
  * List Detected Cameras: `rosrun pointgrey_camera_driver list_cameras`
+ * Run Camera: `roslaunch pointgrey_camera_driver camera.launch`
 
 ## Opening FlyCap
 1. Open the Ubuntu Software Center (either through regular application list on Ubuntu or through the terminal command `software-center`)
