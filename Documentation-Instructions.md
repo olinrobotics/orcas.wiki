@@ -1,6 +1,4 @@
-Welcome to the orcas wiki!
-
-# To do documentation:
+# How to Document
 
 * Create a new page using the sidebar to the right
 * Title your page with the appropriate piece of information (i.e. Flashing Pixhawk with Ardusub)
@@ -14,4 +12,4 @@ Welcome to the orcas wiki!
 * Make sure you include a date along with the documentation (i.e. Date Modified: 2.5.17)
 * Commit changes and save the page
 
-*This Github page is currently under construction. Last edited on 4/16/17 by Connor Novak.*
+*This Github page is currently under construction. Last edited on 4/25/17 by Connor Novak.*
