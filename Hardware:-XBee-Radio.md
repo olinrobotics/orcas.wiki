@@ -40,6 +40,10 @@
 ### Troubleshooting:
 * [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/) - A list of possible bugs by some guy named Faludi
 * [Topic: XBee Pro Constantly Streaming Data](http://forum.arduino.cc/index.php?topic=239485.15) - A forum topic about an issue with XBee Pros
+* [Topic - XBee Pro XSC 53B Unable to Enter API Mode](https://www.digi.com/support/forum/6667/xbee-pro-xsc-s3b-unable-to-enter-api-mode) - An unanswered forum topic about an issue with integrating XBees and Python
+  * Per [this forum thread](https://www.digi.com/support/forum/40172/xbee-pro-xsc-s3-900-mhz-api-drivers), XBee PRO S3Bs do not support API mode.
 ### Vocabulary:
 * [UART](https://learn.sparkfun.com/tutorials/serial-communication/uarts): Universal Asynchronous Reciever/Transmitter
 * 
+
+*This page under construction. Last edited by [Connor Novak](https://github.com/ConnorNovak) on May 2, 2017*
