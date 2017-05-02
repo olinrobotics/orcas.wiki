@@ -28,6 +28,9 @@
     * PAN ID: E4
     * DT (Destination Address): 0
     * MY (Source Address): 1
+* To communicate using XBees within Python, use the xbee library
+  * Documentation at [pypi.python.org](https://pypi.python.org/pypi/XBee) & [python-xbee.readthedocs.io](https://python-xbee.readthedocs.io/en/latest/)
+  * Useful tutorial at [Steven Erdmanczyk Jr's website](http://serdmanczyk.github.io/XBeeAPI-PythonArduino-Tutorial/)
 ##### Notes:
 * When discovering XBee radio, if XCTU says to reset the radio, short pins 10 and 5 on the Adapter board ([source](https://www.digi.com/support/forum/39380/where-is-a-switch-reset-on-xbee-module))
 * When submerged in a pelican case, the XBee radio communication depth is approximately 2 feet, based on rudimentary testing
