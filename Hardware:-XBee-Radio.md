@@ -16,7 +16,7 @@
 ### Computer Side:
 * Download [XTCU Software](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu#productsupport-utilities)
 * Mark file as executable with command `chmod +x (file-name.run)`
-* Run executable with command `sudo ./(file-name.run)`
+* Run executable with command `sudo ./(file-name.run)` (Note: This WILL throw an error! Continue to the next step anyway.)
 * Open application through Desktop with command `sudo ./XCTU.desktop`
 * Follow these instructions: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
 * Radios on Not-the-Remus set to configuration:
