@@ -3,7 +3,7 @@
   * Check battery voltage
   * Check all wire connections and ports
   * Ensure ESC is official BlueRobotics ESC; other ESCs have different activation signals
-#### 2. Arduino Uno with mounted XBee timing out without taking code
+#### 2. Arduino Uno with mounted XBee throwing error: programmer is not responding
   * Download code without shield installed
     1. Unplug Arduino and remove XBee Shield
     2. Plug in Arduino and download code, then unplug again
