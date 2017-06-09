@@ -3,7 +3,16 @@
   * Check battery voltage
   * Check all wire connections and ports
   * Ensure ESC is official BlueRobotics ESC; other ESCs have different activation signals
-#### 2. TODO Add XBee Radio errors and troubleshooting here
+#### 2. Arduino Uno with mounted XBee timing out without taking code
+  * Download code without shield installed
+    1. Unplug Arduino and remove XBee Shield
+    2. Plug in Arduino and download code, then unplug again
+    3. Install XBee Shield and plug in Arduino
+#### 3. Arduino port not showing up on serial port list
+   * Check wire connections at Arduino port and computer port
+   * Wait 60 seconds; sometimes the Arduino takes a while
+   * Try another USB port, Cable, and/or Arduino
+#### 3. TODO Add XBee Radio errors and troubleshooting here
 
 ## How to Troubleshoot
 There are many methods of troubleshooting, and most people have different processes that they go about when they encounter a problem. The following is a singular method that encourages more explicit testing and documentation of errors and resolutions, as well as the steps taken to solve the problems.
@@ -44,4 +53,4 @@ Once you have found a solution, create a solution header and describe the proces
   - Result 11 Motor runs fine
 #### - Solution 1: Replace ESC w/ official BlueRobotics ESC
 
-*This Github page is currently under construction. Last edited on 4/16/17 by Connor Novak.*
+*This Github page is currently under construction. Last edited on 6/09/17 by Connor Novak.*
