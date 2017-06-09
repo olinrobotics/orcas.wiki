@@ -12,6 +12,7 @@
 ### Arduino Side:
 * Followed these instructions: [XBee Shield Hookup Guide](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
 * If constantly recieving data through serial monitor, see Troubleshooting
+* If using Arduino Uno, unplug, remove XBee Shield, download code, then unplug and re-install XBee Shield before running code.
 
 ### Computer Side:
 * Download [XTCU Software](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu#productsupport-utilities)
