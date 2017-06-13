@@ -21,10 +21,14 @@ The LPB Poolcam is a [Grasshopper camera](https://www.ptgrey.com/grasshopper-1-4
 2. Search "flycap"
 
 ## TroubleShooting
-* Raw Documentation created by Henry Rachootin (Class of 2020) during 2017 Spring Semester as part of ORS is placed in the repo for this wiki
- * To access, clone the wiki repository using the link to the right --->
+* Raw Documentation created by Henry Rachootin (Class of 2020) during 2017 Spring Semester as part of ORS is placed in the repository for this wiki
+  * To access, clone the wiki repository using the link to the right --->
 * Ubuntu Software Center gives the error: "No items match "flycap"
- * *unresolved*
+  * *unresolved*
+* Trying to install the pointgrey camera drivers through the Terminal returns the error `E: Unable to locate package ros-kinetic-pointgrey-camera-driver`.
+  1. Go to [ros-drivers/pointgrey_camera_driver](https://github.com/ros-drivers/pointgrey_camera_driver) 
+  2. Clone the repository into your `src` folder in your catkin workspace (most likely called `catkin_ws`)
+  3. Navigate to your main workspace folder (`.../catkin_ws`) and run the command `catkin_make`.
 
 ## Using the Camera
 * Run `roscore` in a terminal
