@@ -82,5 +82,7 @@ Once you have found a solution, create a solution header and describe the proces
   - Result 9: Pending
   - Test 10: Searched for Point Grey Research folder in Applications per [FLIR Knowledge Base tutorial](https://www.ptgrey.com/KB/10548)
   - Result 10: Folder does not exist. Instead, FlyCap2 application exists, as well as flycap.directory and FlyCapture2 Documentation.
+  - Test 11: Ran FlyCap as root by using command `sudo flycap`
+  - Result 11: Same as Result 1
 
 *This Github page is currently under construction. Last edited on 6/16/17 by Connor Novak.*
