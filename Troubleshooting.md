@@ -1,5 +1,5 @@
 ## List of Known Errors & Solutions:
-#### 1. Motor not running or running erratically when using Sample Code
+#### 1. T200 thruster not running or running erratically when using Sample Code
   * Check battery voltage
   * Check all wire connections and ports
   * Ensure ESC is official BlueRobotics ESC; other ESCs have different activation signals
