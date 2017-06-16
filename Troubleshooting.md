@@ -50,7 +50,33 @@ Once you have found a solution, create a solution header and describe the proces
   - Test 10: Change ESC; Send 1500 stop signal, 1700 running signal
   - Result 10: Motor runs fine
   - Test 11: Sent 1300 running signal, 1500 stop signal
-  - Result 11 Motor runs fine
+  - Result 11: Motor runs fine
 #### - Solution 1: Replace ESC w/ official BlueRobotics ESC
+#### - Error 2: FlyCapture Software not installing properly when `install_flycapture.sh` is run; dependency problems (see image)
+  - Test 1: Purge installed libraries, re-run library install command dictated in flycapture README
+  - Result 1: Same error was encountered
+  - Test 2: Following prompts in Ubuntu Software Center, fixed problems (see image)
+  - Result 2: Same as Result 1
+  - Test 3: Re-downloaded 64-bit software file from [FLIR's Software Downloads page](https://www.ptgrey.com/downloads/getsecuredownloaditem/10617)
+  - Result 3: Installation completed successfully; FlyCap2 now listed when searched through Applications.
+#### - Solution 2: Download 64-bit file package from FLIR website and follow README instructions; Possible error from installing 32-bit software package onto 64-bit system, or attempting to use OARS version of software.
+#### - ERROR 3: FlyCap Software cannot find PointGrey BlackFly Camera
+  - Test 1: Refresh camera list
+  - Result 1: No camera listed
+  - Test 2: Look up status light pattern: 3 green flashes
+  - Result 2: Per [documentation](https://www.ptgrey.com/support/downloads/10202), pattern indicates a link-local address (LLA). Indicates that a connection is established
+  - Test 3: Re-plug in ethernet cable running into computer; Refresh camera list
+  - Result 3: Same as Result 1
+  - Test 4: In new Terminal, start `roscore`, in new tab, run command `rosrun pointgrey_camera_driver list_cameras`
+  - Result 4: Failed to find camera, prompted to restart udev; upon restart of udev and duplication of above command, failed to find camera
+  - Test 5: Selected "Auto Force IP" option on FlyCap software and followed prompts
+  - Result 5: Same as Result 1
+  - Test 6: Ran command `iwconfig` with ethernet cable plugged and unplugged; looked for differences
+  - Result 6: Option `eth0` changed between plugged and unplugged, Hardware address is: `HWaddr 28:f1:0e:20:3e:44` (see images)
+  - Test 7: Searched problem through Google using phrase "flycapture not finding camera"
+  - Result 7: Found [StackOverflow](https://stackoverflow.com/questions/44423008/flycap2-software-not-detecting-point-grey-camera-but-ubuntu-system-does), [GitHub Issues](https://github.com/ros-drivers/pointgrey_camera_driver/issues/6),
+  - Test 8: Per StackOverflow 1 link in Result 7, re-ran `rosrun pointgrey_camera_driver list_cameras` as sudo user with the three commands listed.
+  - Result 8: Same as Result 1
+  - Test 9: Contact Support
 
-*This Github page is currently under construction. Last edited on 6/09/17 by Connor Novak.*
+*This Github page is currently under construction. Last edited on 6/16/17 by Connor Novak.*
