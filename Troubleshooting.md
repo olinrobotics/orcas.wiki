@@ -28,7 +28,7 @@ Once you have found a solution, create a solution header and describe the proces
 
 
 ## Error Log:
-#### - Error 1: Motor not turning on w/ sample code
+#### - Error 1: BlueRobotics T200 Thruster not turning on w/ sample code
   - Test 1: Plugged ESC into battery; plugged signal wires into Arduino; black - ground, white - pin 9; plugged arduino into computer; ran sample code
   - Result 1: Motor cycles on/off rapidly when code is run
   - Test 2: plug arduino into computer; re-upload sample code
