@@ -6,11 +6,15 @@ ORCAS is an undergraduate research team within the Olin Robotics Lab working on 
 For more information, continue browsing this wiki, or contact project leaders Isaac Vandor at isaac.vandor@students.olin.edu or Connor Novak at connor@students.olin.edu.
 
 ### Table of Contents
-1. **Platforms**
+1. **General**
+- **Troubleshooting**: A page detailing a possible structure for troubleshooting, as well as bug fixes for problems encountered by the team so far. ([documentation](https://github.com/olinrobotics/orcas/wiki/Troubleshooting))
+- **Design**: Pages detailing design principles, practices, and ideas for designing and building submersibles. ([ideas](https://github.com/olinrobotics/orcas/wiki/Sub-Design-Ideas)) ([instructions](https://github.com/olinrobotics/orcas/wiki/How-to-Design-and-Build-a-Robosub))
+- **Documenting**: A page detailing documentation structure and providing useful information on Markdown. ([documentation](https://github.com/olinrobotics/orcas/wiki/Documentation-Instructions))
+2. **Platforms**
 - **Remus 100**: A research-grade submersible currently undergoing construction. ([reference](https://www.km.kongsberg.com/ks/web/nokbg0240.nsf/AllWeb/D241A2C835DF40B0C12574AB003EA6AB?OpenDocument)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Remus-100:-Overview))
 - **Sandwich Sub**: An ROV prototyping platform built as a proof of concept during the 2016-2017 school year. ([documentation](https://github.com/olinrobotics/orcas/wiki/Sandwich-Sub:-Overview))
-2. **Software**
-3. **Electronics**
+3. **Software**
+4. **Electronics**
 - **LPB Poolcam**: A camera suspended above the testing pool in the Large Project Building. ([reference](https://www.ptgrey.com/blackfly-23-mp-color-gige-vision-poe-sony-imx136-camera)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Electronics:-LPB-Poolcam))
 - **XBee Radios**: A suite of small microcontroller-compatible radios capable of penetrating water. ([reference](https://www.digi.com/products/xbee-rf-solutions/sub-1-ghz-modules/xbee-pro-900hp)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Electronics:-XBee-Radio))
 - **Arduino Uno**: A popular microcontroller prototyping board used for the brains of our submersibles. ([reference](https://www.arduino.cc/en/main/arduinoBoardUno))
