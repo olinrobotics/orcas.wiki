@@ -1,15 +1,23 @@
-# How to Document
-
-* Create a new page using the sidebar to the right
-* Title your page with the appropriate piece of information (i.e. Flashing Pixhawk with Ardusub)
-* Detail the steps you took such that someone with no prior experience can follow them (See the toolbar when writing for how to properly use Markdown)
-  * Useful Markdown link: http://rmarkdown.rstudio.com/authoring_basics.html
-* To add an image:
-  * Clone wiki repo using link on the right hand side of this page. -->
-  * Place image file in images folder in orcas repo, commit, and push
-  * Syntax to put image into your markdown file: `![free willie image caption](https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg)` <br />
+### Overview:
+This page documents how to document on the ORCAS wiki, as well as many other wikis throughout the Olin Robotics Lab. The following formatting is used by Connor Novak, one of the current documentation maintainers, and is an effective and standardized way of conveying information.
+### Process:
+1. **Create Page** <br/>
+Create a new page using the green "New Page" button in the upper right of every Wiki page.
+2. **Choose Title** <br/>
+Title your page with the appropriate sub-heading and piece of information (i.e. Electronics: Flashing Pixhawk with Ardusub). If you are unsure of a sub-heading, see the [Table of Contents](https://github.com/olinrobotics/orcas/wiki#table-of-contents) on the [Home page](https://github.com/olinrobotics/orcas/wiki).
+3. **Write Documentation** </br>
+Detail the steps you took such that someone with no prior experience can follow them (See the toolbar when writing for how to properly use Markdown). Check out the reference link for some useful Markdown basics. ([reference](http://rmarkdown.rstudio.com/authoring_basics.html))
+4. **Add Links** </br>
+If you found any online documents helpful, link them using the link button in the Markdown toolbar. If you referenced any other pages of this or other Wikis, include a link to the page by copying and linking the URL of the page. If you want to link to a heading on the page, click the link icon that shows up when you mouse over the heading on the respective page and copy the resulting URL.
+5. **Add Images** <br/>
+If you have taken or could take images that are useful for understanding your work, follow these steps.
+  - 1a. Clone the orcas repo, place image file in images folder, commit, and push.
+  - 1b. Navigate to the [images folder](https://github.com/olinrobotics/orcas/tree/master/images) of the orcas repo and use the "Upload Files" button to upload your image file.
+  - 2. Use the image icon in the toolbar, or use this syntax to put the image into your markdown file: `![free willie image caption](https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg)` <br />
 ![*gasp* You found the super secret text!](https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg)
-* Make sure you include a date along with the documentation (i.e. Date Modified: 2.5.17)
-* Commit changes and save the page
+6. **Signature** <br/>
+After completing your documentation, include a line dictating when you modified the page. If one with your name already exists, modify it. Otherwise, create a new line. (ex. `*Last edited by Connor Novak on 4/25/17.*`)
+7. ** Finishing Up** <br/>
+ Commit changes and save the page. If you would like, submit a quick message stating what you documented so that if later readers have questions about a piece of documentation, they know who added it and when.
 
-*This Github page is currently under construction. Last edited on 4/25/17 by Connor Novak.*
+*Last edited by Connor Novak on 06/19/17.*
