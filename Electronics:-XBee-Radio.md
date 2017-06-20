@@ -1,13 +1,13 @@
-## Hardware:
-* 1X [XBee Radio Arduino Shield](https://www.sparkfun.com/products/12847?gclid=CjwKEAjwh9PGBRCfso2n3ODgvUcSJAAhpW5osXy10xGx8CWdVd5FsGMyRSWp2XkIQlIDqiHFfaVk8xoCTlrw_wcB)
-  * Soldering Kit
-  * Header Pins
-* 2X [XBee Radio Chip](http://www.mouser.com/ProductDetail/Digi-International/XBP9B-XCWT-002/?qs=bzXpJip73spEyMhmjuoP5w%3D%3D&gclid=CjwKEAjwh9PGBRCfso2n3ODgvUcSJAAhpW5oVDqlDysG84re2l3V9UD49cnvlc904QLzBLGSuZqFGhoC5j7w_wcB)
-* 1X [XBee Adapter 3.3V](http://www.gravitech.us/xbeeadapter33v.html)
-* 1X Arduino
-* 1X Computer w/ X-CTU installed
+### Hardware:
+- 1X XBee Radio Arduino Shield ([reference](https://www.sparkfun.com/products/12847?gclid=CjwKEAjwh9PGBRCfso2n3ODgvUcSJAAhpW5osXy10xGx8CWdVd5FsGMyRSWp2XkIQlIDqiHFfaVk8xoCTlrw_wcB))
+  - Soldering Kit
+  - Header Pins
+- 2X XBee Radio Chip ([reference](http://www.mouser.com/ProductDetail/Digi-International/XBP9B-XCWT-002/?qs=bzXpJip73spEyMhmjuoP5w%3D%3D&gclid=CjwKEAjwh9PGBRCfso2n3ODgvUcSJAAhpW5oVDqlDysG84re2l3V9UD49cnvlc904QLzBLGSuZqFGhoC5j7w_wcB))
+- 1X XBee Adapter 3.3V ([reference](http://www.gravitech.us/xbeeadapter33v.html))
+- 1X Arduino
+- 1X Computer w/ X-CTU software installed
 
-## Software:
+### Software:
 
 ### Arduino Side:
 * Followed these instructions: [XBee Shield Hookup Guide](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
