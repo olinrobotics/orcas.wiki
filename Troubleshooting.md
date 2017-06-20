@@ -79,10 +79,12 @@ Once you have found a solution, create a solution header and describe the proces
   - Test 8: Per StackOverflow 1 link in Result 7, re-ran `rosrun pointgrey_camera_driver list_cameras` as sudo user with the three commands listed.
   - Result 8: Same as Result 1
   - Test 9: Contact Support
-  - Result 9: Pending
+  - Result 9: Was linked to this article ([resource](https://www.ptgrey.com/KB/10933))
   - Test 10: Searched for Point Grey Research folder in Applications per [FLIR Knowledge Base tutorial](https://www.ptgrey.com/KB/10548)
   - Result 10: Folder does not exist. Instead, FlyCap2 application exists, as well as flycap.directory and FlyCapture2 Documentation.
   - Test 11: Ran FlyCap as root by using command `sudo flycap`
   - Result 11: Same as Result 1
+  - Test 12: Followed instructions in article from Result 9 (note. Used eth0 port, not eth1 port)
+  - Result 12: 
 
-*This Github page is currently under construction. Last edited on 6/16/17 by Connor Novak.*
+*This Github page last edited by Connor Novak on 06/20/17.*
