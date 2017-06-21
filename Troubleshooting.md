@@ -85,6 +85,10 @@ Once you have found a solution, create a solution header and describe the proces
   - Test 11: Ran FlyCap as root by using command `sudo flycap`
   - Result 11: Same as Result 1
   - Test 12: Followed instructions in article from Result 9 (note. Used eth0 port, not eth1 port)
-  - Result 12: 
-
+  - Result 12: See Test 13, Test 14
+  - Test 13: In Network settings (see image), clicked on options for wired connection and changed the IvP4 Settings method from "Automatic" to "Link-Local only" (see image), then reset the connection.
+![error 3 image 4](https://github.com/olinrobotics/orcas/blob/master/images/170621_Error3Pic4.png)
+![error 3 image 5](https://github.com/olinrobotics/orcas/blob/master/images/170621_Error3Pic5.png)
+  - Result 13: Same as Result 1
+  - Test 14: Per advice from support personnel (see image), installed FlyCap2 in Windows;
 *This Github page last edited by Connor Novak on 06/20/17.*
