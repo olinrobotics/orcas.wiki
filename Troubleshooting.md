@@ -97,5 +97,7 @@ Once you have found a solution, create a solution header and describe the proces
   - Result 15: Same as Result 1
   - Test 16: Refreshed; Clicked the "Auto Force IP" button;
   - Result 16: Same as Result 1
+  - Test 17: Per instructions in article from Result 9 (Steps 2-3), toggled bit 31 (Persistent IP Bit); Verified persistent IP Address to be 192.168.0.2, Verified persistent subnet mask to be 255.255.255.0, Found Persistent Default Gateway to be 192.168.0.40, changed to 00.00.00.00; Re-ran Test 15
+  - Result 17: 
 
 *This Github page last edited by Connor Novak on 06/22/17.*
