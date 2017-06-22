@@ -93,4 +93,9 @@ Once you have found a solution, create a solution header and describe the proces
   - Test 14: Per advice from support personnel (see image), installed FlyCap2 in Windows; Reset IP Connection
 ![error 3 image 6](https://github.com/olinrobotics/orcas/blob/master/images/170622_Error3Pic6.PNG)
   - Result 14: Was able to discover camera; IP Address is 169.254.0.2
-*This Github page last edited by Connor Novak on 06/20/17.*
+  - Test 15: Returned to Ubuntu; Per instructions in article from Result 9 (Step 4), reset IP Address of port to IP Address of camera (written in Result 14); reset port and verified new IP Address
+  - Result 15: Same as Result 1
+  - Test 16: Refreshed; Clicked the "Auto Force IP" button;
+  - Result 16: Same as Result 1
+
+*This Github page last edited by Connor Novak on 06/22/17.*
