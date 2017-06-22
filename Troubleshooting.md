@@ -91,4 +91,5 @@ Once you have found a solution, create a solution header and describe the proces
 ![error 3 image 5](https://github.com/olinrobotics/orcas/blob/master/images/170621_Error3Pic5.png)
   - Result 13: Same as Result 1
   - Test 14: Per advice from support personnel (see image), installed FlyCap2 in Windows;
+![error 3 image 6](https://github.com/olinrobotics/orcas/blob/master/images/170622_Error3Pic6.PNG)
 *This Github page last edited by Connor Novak on 06/20/17.*
