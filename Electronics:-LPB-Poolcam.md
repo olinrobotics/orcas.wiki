@@ -29,7 +29,8 @@ The LPB Poolcam is a [Point Grey Blackfly camera](https://www.ptgrey.com/blackfl
   1. Go to [ros-drivers/pointgrey_camera_driver](https://github.com/ros-drivers/pointgrey_camera_driver) 
   2. Clone the repository into your `src` folder in your catkin workspace (most likely called `catkin_ws`)
   3. Navigate to your main workspace folder (`.../catkin_ws`) and run the command `catkin_make`.
-
+* Camera doesn't show up in FlyCapture software
+  check your firewall; see Troubleshooting, Error 3 for details
 ## Using the Camera
 * Run `roscore` in a terminal
 * List Detected Cameras: `rosrun pointgrey_camera_driver list_cameras`
