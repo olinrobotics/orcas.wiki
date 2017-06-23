@@ -98,6 +98,8 @@ Once you have found a solution, create a solution header and describe the proces
   - Test 16: Refreshed; Clicked the "Auto Force IP" button;
   - Result 16: Same as Result 1
   - Test 17: Per instructions in article from Result 9 (Steps 2-3), toggled bit 31 (Persistent IP Bit); Verified persistent IP Address to be 192.168.0.2, Verified persistent subnet mask to be 255.255.255.0, Found Persistent Default Gateway to be 192.168.0.40, changed to 00.00.00.00; Re-ran Test 15
-  - Result 17: 
+  - Result 17: Same as Result 1; However, blink code of camera changed to single green blinks, indicating a "Persistent IP Address".
+  - Test 18: Used IP Address Calculator ([link](http://jodies.de/ipcalc?host=192.168.0.2&mask1=255.255.255.0&mask2=&help=Help)) to verify IP Address given to port
+  - Result 18: IP Address given to port looks fine; confused about IP Address Calculator purpose. . .
 
 *This Github page last edited by Connor Novak on 06/22/17.*
