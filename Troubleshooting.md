@@ -103,4 +103,7 @@ Once you have found a solution, create a solution header and describe the proces
   - Result 18: IP Address given to port looks fine; confused about IP Address Calculator purpose. . .
   - Test 19: Determined port was talking to itself because of duplicate IP Addresses; Changed IP Address to 192.168.0.3;
   - Result 19: Validated that camera data was coming in when cord plugged in, not when cord unplugged; Same as Result 1
+  - Test 20: Disabled firewall using `sudo ufw status` to check it, and `sudo ufw disable`
+  - Result 20: Camera showed up in FlyCap Software
+#### - Solution 3: Turn off firewall and refresh connection
 *This Github page last edited by Connor Novak on 06/22/17.*
