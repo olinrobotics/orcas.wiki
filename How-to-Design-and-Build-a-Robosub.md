@@ -1,7 +1,7 @@
-### Overview:
-The following steps document David Barrett's methods for designing and building a robotic submsersible, as conveyed through a sit-down meeting to a group of research students during the Spring 2017 school year.
+## Overview:
+The following page contains documentation of David Barrett's methods for designing and building a robotic submsersible, as conveyed through a sit-down meeting to a group of research students during the Spring 2017 school year. It also contains links to useful sites, forums, and lesson plans about submersibles.
 
-### Process:
+## Process:
 1. **Answer "Why" Question** <br/>
 Before starting any project, first answer the question, "why am I designing and building this artifact?" The answer can be as simple as "I want to build a submersible to navigate around a pool" or as complex as "I want a submersible platform with the ability to drop payloads to be used in scientific missions". Without a satisfactory answer to this question, however, there is no point to design.
 
@@ -19,3 +19,5 @@ This part is fairly self-explanatory. Buy the parts, put them together. Now, you
 
 6. **Software Diagram** <br />
 Before you begin writing code for the sub, you need to first build a Software Diagram dictating how all of the individual parts fit together. How are the motors controlled? What is the protocol for reading data from the camera? This can be pseudocode, but you need a basic framework that deals with most major use cases to ensure that your code remains legible and usable.
+## Resources
+- **R/C Sub School**: A curriculum of basic model submersible concepts built by the SubCommittee forum of submersible hobbyists. ([link](http://www.subcommittee.com/sub101.html))
