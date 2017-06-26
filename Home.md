@@ -19,5 +19,6 @@ If you want to see the statuses of the platforms, visit the Water Vehicles tab o
 - **XBee Radios**: A suite of small microcontroller-compatible radios capable of penetrating water. ([reference](https://www.digi.com/products/xbee-rf-solutions/sub-1-ghz-modules/xbee-pro-900hp)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Electronics:-XBee-Radio))
 - **Arduino Uno**: A popular microcontroller prototyping board used for the brains of our submersibles. ([reference](https://www.arduino.cc/en/main/arduinoBoardUno))
 - **Ruggeduino**: A more rugged version of the Arduino Uno used for final version of our submersibles. ([reference](https://www.rugged-circuits.com/ruggeduino/))
+- **RCABS Ballast System**: A pump-and-valve system for controlling the operating depth of a submersible. ([reference](http://www.subcommittee.com/rcss-rcabs.html)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Electronics:-RCABS-Ballast-System))
 
 *Last edited by Connor Novak on 06/19/17.*
