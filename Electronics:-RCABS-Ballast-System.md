@@ -14,3 +14,5 @@ This page contains documentation of an RCABS ballast system build. For a descrip
 - **Small Signal NPN Transistor**: (1x) ([reference](https://www.sparkfun.com/datasheets/Components/2N3904.pdf))
 ## Diagram
 ![Wiring Diagram for RCABS Ballast System](https://github.com/olinrobotics/orcas/blob/master/images/170626_RCABS_Diagram%20(1).jpg)
+
+*Last edited by Connor Novak on 06/27/2017*
