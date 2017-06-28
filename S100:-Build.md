@@ -6,4 +6,8 @@ This wiki page documents the build process for an S100 micro submersible built a
 
 ## Parts List
 - hitec RCD8600 Micro 555 Receiver ([reference](http://hitecrcd.com/faqs/receivers/micro-555)) ([reference](https://www.rcgroups.com/forums/showthread.php?2373775-Hitec-rcd-8600-micro-555-fm-5-channel-rx))
+- JR XP9303 Transmitter ([reference](http://www.rcuniverse.com/magazine/article_display.cfm?article_id=515))
 ## Process
+
+* This Github Wiki Page Under Construction* </br>
+* Connor Novak last edited on 06/28/17* <br/>
