@@ -13,6 +13,7 @@ If you want to see the statuses of the platforms, visit the Water Vehicles tab o
 2. **Platforms**
 - **Remus 100**: A research-grade submersible currently undergoing construction. ([reference](https://www.km.kongsberg.com/ks/web/nokbg0240.nsf/AllWeb/D241A2C835DF40B0C12574AB003EA6AB?OpenDocument)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Remus-100:-Overview))
 - **Sandwich Sub**: An ROV prototyping platform built as a proof of concept during the 2016-2017 school year. ([documentation](https://github.com/olinrobotics/orcas/wiki/Sandwich-Sub:-Overview))
+- **Minisub**: An ROV test hull for basic electronics built during the 2017 summer. ([documentation](https://github.com/olinrobotics/orcas/wiki/Minisub:-Build))
 3. **Software**
 4. **Electronics**
 - **LPB Poolcam**: A camera suspended above the testing pool in the Large Project Building. ([reference](https://www.ptgrey.com/blackfly-23-mp-color-gige-vision-poe-sony-imx136-camera)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Electronics:-LPB-Poolcam))
@@ -21,4 +22,4 @@ If you want to see the statuses of the platforms, visit the Water Vehicles tab o
 - **Ruggeduino**: A more rugged version of the Arduino Uno used for final version of our submersibles. ([reference](https://www.rugged-circuits.com/ruggeduino/))
 - **RCABS Ballast System**: A pump-and-valve system for controlling the operating depth of a submersible. ([reference](http://www.subcommittee.com/rcss-rcabs.html)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Electronics:-RCABS-Ballast-System))
 
-*Last edited by Connor Novak on 06/27/17.*
+*Last edited by Connor Novak on 06/30/17.*
