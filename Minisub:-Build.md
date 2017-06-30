@@ -13,6 +13,7 @@ This wiki page documents the build process for a micro submersible built as an e
 - JR XP9303 Transmitter ([reference](http://www.rcuniverse.com/magazine/article_display.cfm?article_id=515))
 - Mos Module ([reference](http://www.spikenzielabs.com/Catalog/index.php?main_page=product_info&products_id=1152))
 - L78S09CV Voltage Regulator ([reference]())
+- Turnigy 11.1V 3 Cell Li-Po Battery ([reference](https://hobbyking.com/en_us/turnigy-nano-tech-1300mah-3s-45-90c-lipo-pack.html))
 ## Process
 
 * This Github Wiki Page Under Construction* </br>
