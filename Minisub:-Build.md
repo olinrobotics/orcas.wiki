@@ -8,8 +8,11 @@ This wiki page documents the build process for a micro submersible built as an e
 ![Minisub Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
 
 ## Parts List
+- Arduino Uno ([reference](https://store.arduino.cc/usa/arduino-uno-rev3))
 - hitec RCD8600 Micro 555 Receiver ([reference](http://hitecrcd.com/faqs/receivers/micro-555)) ([reference](https://www.rcgroups.com/forums/showthread.php?2373775-Hitec-rcd-8600-micro-555-fm-5-channel-rx))
 - JR XP9303 Transmitter ([reference](http://www.rcuniverse.com/magazine/article_display.cfm?article_id=515))
+- Mos Module ([reference](http://www.spikenzielabs.com/Catalog/index.php?main_page=product_info&products_id=1152))
+- L78S09CV Voltage Regulator ([reference]())
 ## Process
 
 * This Github Wiki Page Under Construction* </br>
