@@ -1,8 +1,11 @@
 ## Overview
-This wiki page documents the build process for an S100 micro submersible built as an experiment by ORCAS during summer '17.
+This wiki page documents the build process for a micro submersible built as an experiment by ORCAS during summer '17.
 
 ## Sources
 - **Sparkfun Article**: Overview of controlling arduinos with RC transmitters ([link](https://www.sparkfun.com/tutorials/348))
+
+## Diagrams
+![Minisub Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
 
 ## Parts List
 - hitec RCD8600 Micro 555 Receiver ([reference](http://hitecrcd.com/faqs/receivers/micro-555)) ([reference](https://www.rcgroups.com/forums/showthread.php?2373775-Hitec-rcd-8600-micro-555-fm-5-channel-rx))
@@ -10,4 +13,4 @@ This wiki page documents the build process for an S100 micro submersible built a
 ## Process
 
 * This Github Wiki Page Under Construction* </br>
-* Connor Novak last edited on 06/28/17* <br/>
+* Connor Novak last edited on 06/30/17* <br/>
