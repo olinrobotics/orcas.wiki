@@ -1,17 +1,21 @@
 ## List of Known Errors & Solutions:
-#### 1. T200 thruster not running or running erratically when using Sample Code
+1. T200 thruster not running or running erratically when using Sample Code
   * Check battery voltage
   * Check all wire connections and ports
   * Ensure ESC is official BlueRobotics ESC; other ESCs have different activation signals
-#### 2. Arduino Uno with mounted XBee throwing error: programmer is not responding
+2. Arduino Uno with mounted XBee throwing error: programmer is not responding
   * Download code without shield installed
     1. Unplug Arduino and remove XBee Shield
     2. Plug in Arduino and download code, then unplug again
     3. Install XBee Shield and plug in Arduino
-#### 3. Arduino port not showing up on serial port list
+3. Arduino port not showing up on serial port list
    * Check wire connections at Arduino port and computer port
    * Wait 60 seconds; sometimes the Arduino takes a while
    * Try another USB port, Cable, and/or Arduino
+4. XP9303 Transmitter radio beeping loud & cont. on startup with displayed error: <br/>
+SW WARNING ! <br/>
+AUX2 SW FM1
+   * Toggle the AUX2 switch into different modes until the beeping stops. This is a safety feature ([reference](https://www.rcgroups.com/forums/showthread.php?632604-JR-9303-SW-WARNING-%21-error-locking-up-radio))
 #### 3. TODO Add XBee Radio errors and troubleshooting here
 
 ## How to Troubleshoot
