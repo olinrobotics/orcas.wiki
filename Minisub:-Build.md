@@ -4,6 +4,7 @@ This wiki page documents the build process for a micro submersible built as an e
 ## Sources
 - **Sparkfun Article**: Overview of controlling arduinos with RC transmitters ([link](https://www.sparkfun.com/tutorials/348))
 - **RCArduino Blog Post**: Why/How to use Interrupts to Read RC Signals w/ Arduino ([link](http://rcarduino.blogspot.com/2012/01/how-to-read-rc-receiver-with.html))
+- **XP3903 Transmitter Manual**: Manual for Transmitter Programming & Setup ([link](https://data2.manualslib.com/pdf4/87/8610/860965-jr/xp9303.pdf?e9c2b66287bd4c5b35ff3a013e52f49b))
 
 ## Diagrams
 ![Minisub Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
