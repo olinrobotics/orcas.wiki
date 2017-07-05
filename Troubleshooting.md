@@ -16,6 +16,8 @@
 SW WARNING ! <br/>
 AUX2 SW FM1
    * Toggle the AUX2 switch into different modes until the beeping stops. This is a safety feature ([reference](https://www.rcgroups.com/forums/showthread.php?632604-JR-9303-SW-WARNING-%21-error-locking-up-radio))
+5. Arduino hooked up to receiver not reading all controls from transmitter
+   * Make sure to use digital pins with a `~` next to them; these are PWM ports, with the added functionality of PWM control ([reference](https://electronics.stackexchange.com/questions/67116/why-do-some-pins-have-signs-next-to-their-numbers))
 #### 3. TODO Add XBee Radio errors and troubleshooting here
 
 ## How to Troubleshoot
