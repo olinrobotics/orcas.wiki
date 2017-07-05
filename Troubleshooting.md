@@ -112,4 +112,4 @@ Once you have found a solution, create a solution header and describe the proces
   - Test 20: Disabled firewall using `sudo ufw status` to check it, and `sudo ufw disable`
   - Result 20: Camera showed up in FlyCap Software
 #### - Solution 3: Turn off firewall and refresh connection
-*This Github page last edited by Connor Novak on 06/22/17.*
+*Connor Novak last edited on 07/04/17* <br/>
