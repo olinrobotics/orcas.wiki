@@ -16,7 +16,11 @@ This wiki page documents the build process for a micro submersible built as an e
 - Mos Module ([reference](http://www.spikenzielabs.com/Catalog/index.php?main_page=product_info&products_id=1152))
 - L78S09CV Voltage Regulator ([reference](http://www.mouser.com/ProductDetail/STMicroelectronics/L78S09CV/?qs=QRsLLuHQazCCdYrl%252bmPkLQ%3D%3D))
 - Turnigy 11.1V 3 Cell Li-Po Battery ([reference](https://hobbyking.com/en_us/turnigy-nano-tech-1300mah-3s-45-90c-lipo-pack.html))
+- Power Distribution Bus ([reference](https://www.adafruit.com/product/737))
 ## Process
-
+1. Print 1x single pass-through end cap & 1x double pass-through end cap (insert picture here)
+2. Seal end cap surfaces
+3. Create motor wire hull pass-through connectors
+3. Choose tube clamps and thruster mounts as necessary for chosen thruster configuration ([documentation]()); print clamps & thruster mounts
 * This Github Wiki Page Under Construction* </br>
 * Connor Novak last edited on 07/04/17* <br/>
