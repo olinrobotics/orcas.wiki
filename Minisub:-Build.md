@@ -12,6 +12,7 @@ This wiki page documents the build process for a micro submersible built as an e
 ## Parts List
 - Arduino Uno ([reference](https://store.arduino.cc/usa/arduino-uno-rev3))
 - hitec RCD8600 Micro 555 Receiver ([reference](http://hitecrcd.com/faqs/receivers/micro-555)) ([reference](https://www.rcgroups.com/forums/showthread.php?2373775-Hitec-rcd-8600-micro-555-fm-5-channel-rx))
+- PCM S 9 Channel 72MHz Receiver ([reference](https://www.rcgroups.com/forums/showthread.php?2783564-PCM-S-9-Channel-Ner-649S-72MHZ-Receiver-Jr)) ([reference](http://www.ebay.com/itm/JR-9CH-NER-649S-SPCM-ABC-72Mhz-RECEIVER-CRYSTAL-50-INCLUDED-/162572453061?hash=item25da12c4c5:g:gH4AAOSwzLlXgpJf))
 - JR XP9303 Transmitter ([reference](http://www.rcuniverse.com/magazine/article_display.cfm?article_id=515))
 - Mos Module ([reference](http://www.spikenzielabs.com/Catalog/index.php?main_page=product_info&products_id=1152))
 - L78S09CV Voltage Regulator ([reference](http://www.mouser.com/ProductDetail/STMicroelectronics/L78S09CV/?qs=QRsLLuHQazCCdYrl%252bmPkLQ%3D%3D))
