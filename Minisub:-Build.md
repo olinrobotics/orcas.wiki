@@ -24,4 +24,4 @@ This wiki page documents the build process for a micro submersible built as an e
 3. Create motor wire hull pass-through connectors
 3. Choose tube clamps and thruster mounts as necessary for chosen thruster configuration ([documentation]()); print clamps & thruster mounts
 * This Github Wiki Page Under Construction* </br>
-* Connor Novak last edited on 07/04/17* <br/>
+* Connor Novak last edited on 07/06/17* <br/>
