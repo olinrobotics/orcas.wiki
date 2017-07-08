@@ -30,5 +30,5 @@ This wiki page documents the build process for Pluto, a small ROV built as an ex
 8. Connect PWR pin on receiver to 5V pin on Arduino; Connect GND pin on receiver to GND PDB
 9. Connect SIG pin from each receiver channel to Arduino PWM digital port (insert picture here)
 
-* This Github Wiki Page Under Construction* </br>
-* Connor Novak last edited on 07/06/17* <br/>
+*This Github Wiki Page Under Construction* </br>
+*Connor Novak last edited on 07/08/17* <br/>
