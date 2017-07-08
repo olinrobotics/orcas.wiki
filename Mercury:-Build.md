@@ -1,0 +1,2 @@
+## Parts:
+- - 1X PCM S 9 Channel 72MHz Receiver ([reference](https://www.rcgroups.com/forums/showthread.php?2783564-PCM-S-9-Channel-Ner-649S-72MHZ-Receiver-Jr)) ([reference](http://www.ebay.com/itm/JR-9CH-NER-649S-SPCM-ABC-72Mhz-RECEIVER-CRYSTAL-50-INCLUDED-/162572453061?hash=item25da12c4c5:g:gH4AAOSwzLlXgpJf))
