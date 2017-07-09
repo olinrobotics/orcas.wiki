@@ -10,6 +10,7 @@ This wiki page documents the build process for Pluto, a small ROV built as an ex
 ![Minisub Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
 
 ## Parts List
+- 1X 
 - 1X Arduino Uno ([reference](https://store.arduino.cc/usa/arduino-uno-rev3))
 - 1X hitec RCD8600 Micro 555 Receiver ([reference](http://hitecrcd.com/faqs/receivers/micro-555)) ([reference](https://www.rcgroups.com/forums/showthread.php?2373775-Hitec-rcd-8600-micro-555-fm-5-channel-rx))
 - 1X JR XP9303 Transmitter ([reference](http://www.rcuniverse.com/magazine/article_display.cfm?article_id=515))
