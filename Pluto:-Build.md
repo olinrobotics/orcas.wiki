@@ -7,17 +7,21 @@ This wiki page documents the build process for Pluto, a small ROV built as an ex
 - **XP3903 Transmitter Manual**: Manual for Transmitter Programming & Setup ([link](https://data2.manualslib.com/pdf4/87/8610/860965-jr/xp9303.pdf?e9c2b66287bd4c5b35ff3a013e52f49b))
 
 ## Diagrams
+WARNING: OUT OF DATE <br/>
 ![Minisub Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
 
 ## Parts List
-- 1X 
 - 1X Arduino Uno ([reference](https://store.arduino.cc/usa/arduino-uno-rev3))
 - 1X hitec RCD8600 Micro 555 Receiver ([reference](http://hitecrcd.com/faqs/receivers/micro-555)) ([reference](https://www.rcgroups.com/forums/showthread.php?2373775-Hitec-rcd-8600-micro-555-fm-5-channel-rx))
 - 1X JR XP9303 Transmitter ([reference](http://www.rcuniverse.com/magazine/article_display.cfm?article_id=515))
-- 3X Mos Module ([reference](http://www.spikenzielabs.com/Catalog/index.php?main_page=product_info&products_id=1152))
+- 3X 30V 22 milli-ohm logic level MOSFET ([reference](https://assets.nexperia.com/documents/data-sheet/PSMN022-30PL.pdf))
 - 1X L78S09CV Voltage Regulator ([reference](http://www.mouser.com/ProductDetail/STMicroelectronics/L78S09CV/?qs=QRsLLuHQazCCdYrl%252bmPkLQ%3D%3D))
 - 1X Turnigy 11.1V 3 Cell Li-Po Battery ([reference](https://hobbyking.com/en_us/turnigy-nano-tech-1300mah-3s-45-90c-lipo-pack.html))
-- 2X Power Distribution Bus ([reference](https://www.adafruit.com/product/737))
+- 2X Power Distribution Bus ([CAD](https://cad.onshape.com/documents/dcb70b51f0d0c2e4171b3883/w/4effadf9743366c9c760d5f9/e/b18d8abe1d92b384bfffdf62))
+- 3X 10K Resistor ([reference](https://www.sparkfun.com/products/8374))
+- 3X 100K Resistor ([reference](https://www.amazon.com/Projects-100k-Resistors-Choose-Quantity/dp/B071L6BDJV))
+- 3X 1N4007 Diode ([reference](http://www.mouser.com/ds/2/149/1N4007-888322.pdf))
+- WARNING: UNFINISHED
 ## Process
 1. Print 1X triple pass-through end cap & 1X sealed end cap (insert picture here)
 2. Seal end cap surfaces ([documentation]())
@@ -29,6 +33,7 @@ This wiki page documents the build process for Pluto, a small ROV built as an ex
 7. For each Mos Module, Connect GND leg to GND PDB; Connect VIN leg to 12V PDB; Connect Signal leg to Arduino PWM digital port (insert picture here)
 8. Connect PWR pin on receiver to 5V pin on Arduino; Connect GND pin on receiver to GND PDB
 9. Connect SIG pin from each receiver channel to Arduino PWM digital port (insert picture here)
+WARNING: THIS SECTION UNFINISHED
 
-*This Github Wiki Page Under Construction* </br>
-*Connor Novak last edited on 07/08/17* <br/>
+*This Github Wiki Page Under Construction* <br/>
+*Connor Novak last edited on 07/12/17* <br/>
