@@ -15,7 +15,7 @@ For example, if a mounting hole needs to be 2 inches away from another hole hori
  
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/helpfulDimensions.PNG" width="400"> 
 
-<img src="https://github.com/olinrobotics/orcas/blob/master/images/unhelpfulDimensions.PNG" width="365"> 
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/unhelpfulDimensions.PNG" width="400"> 
 
 2. Add main assembly along with all parts and subassemblies to one folder on your computer. Provide a descriptive name for the folder such as: _Pluto 2.5”OD Sub CAD_  
     + __Only include parts relevant to the assembly.__  
