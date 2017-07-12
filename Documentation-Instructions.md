@@ -17,10 +17,11 @@ If you have taken or could take images that are useful for understanding your wo
 ![*gasp* You found the super secret text!](https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg)    
   - 2b. To resize the image, instead use this syntax and replace '200' with the desired image width.    
 `<img src="https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg" width="200">`       
-<img src="https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg" width="200">    
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg" width="200">  
+   
 6. **Signature** <br/>
 After completing your documentation, include a line dictating when you modified the page. If one with your name already exists, modify it. Otherwise, create a new line. (ex. `*Last edited by Connor Novak on 4/25/17.*`)
-7. ** Finishing Up** <br/>
+7. **Finishing Up** <br/>
  Commit changes and save the page. If you would like, submit a quick message stating what you documented so that if later readers have questions about a piece of documentation, they know who added it and when.
 
-*Last edited by Connor Novak on 06/19/17.*
+*Last edited by Christina Segar on 07/12/17.*
