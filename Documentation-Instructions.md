@@ -13,8 +13,11 @@ If you found any online documents helpful, link them using the link button in th
 If you have taken or could take images that are useful for understanding your work, follow these steps.
   - 1a. Clone the orcas repo, place image file in images folder, commit, and push.
   - 1b. Navigate to the [images folder](https://github.com/olinrobotics/orcas/tree/master/images) of the orcas repo and use the "Upload Files" button to upload your image file.
-  - 2. Use the image icon in the toolbar, or use this syntax to put the image into your markdown file: `![free willie image caption](https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg)` <br />
-![*gasp* You found the super secret text!](https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg)
+  - 2a. Use the image icon in the toolbar, or use this syntax to put the image into your markdown file: `![free willie image caption](https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg)` <br />
+![*gasp* You found the super secret text!](https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg)    
+  - 2b. To resize the image, instead use this syntax and replace '200' with the desired image width.    
+`<img src="https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg" width="200">`       
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/free_willie.jpg" width="200">    
 6. **Signature** <br/>
 After completing your documentation, include a line dictating when you modified the page. If one with your name already exists, modify it. Otherwise, create a new line. (ex. `*Last edited by Connor Novak on 4/25/17.*`)
 7. ** Finishing Up** <br/>
