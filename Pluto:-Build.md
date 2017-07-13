@@ -36,7 +36,16 @@ WARNING: OUT OF DATE <br/>
 7. For each Mos Module, Connect GND leg to GND PDB; Connect VIN leg to 12V PDB; Connect Signal leg to Arduino PWM digital port (insert picture here)
 8. Connect PWR pin on receiver to 5V pin on Arduino; Connect GND pin on receiver to GND PDB
 9. Connect SIG pin from each receiver channel to Arduino PWM digital port (insert picture here)
-WARNING: THIS SECTION UNFINISHED
+WARNING: THIS SECTION UNFINISHED  
+
+## CAD  
+Isomeric View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmISO.JPG" width="500">  
+Side View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmSIDE.JPG" width="500">  
+Top View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmTOP.JPG" width="500">   
+ 
+Electronics Board Top View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1BoardIsoTOP.JPG" width="500">  
+Electroncis Board Bottom View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1BoardIsoBOTTOM.JPG" width="500">  
+
 
 *This Github Wiki Page Under Construction* <br/>
-*Connor Novak last edited on 07/12/17* <br/>
+*Christina Segar last edited on 07/13/17* <br/>
