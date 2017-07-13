@@ -7,6 +7,7 @@ This wiki page documents the build process for Pluto, a small ROV built as an ex
 - **XP3903 Transmitter Manual**: Manual for Transmitter Programming & Setup ([link](https://data2.manualslib.com/pdf4/87/8610/860965-jr/xp9303.pdf?e9c2b66287bd4c5b35ff3a013e52f49b))
 
 ## Diagrams
+Wiring Diagrams made using Fritzing software ([reference](http://fritzing.org/download/?donation=0)) <br/>
 WARNING: OUT OF DATE <br/>
 ![Minisub Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
 
