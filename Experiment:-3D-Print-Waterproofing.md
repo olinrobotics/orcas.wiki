@@ -36,6 +36,8 @@
 | Application of  Waterproofing | 11.5 g           | 11.5 g           | 13.5 g           |
 | After Submersion              | 13.3 g           | 11.5 g           | 13.6 g           |
 
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/170713_Cylinders2.JPG" width="200">
+
 After a submersion period of 24 hours, the control cylinder had gained slightly under 2 grams. Meanwhile, the epoxied cylinder gained a tenth of a gram, and the acetone cylinder remained a constant mass. Observation in the vacuum chamber showed the control cylinder to offgas water, but the other two cylinders did not change noticeably.
 ## Sources
 - Instructable: Using Wax to Waterproof 3D-Prints ([link](http://www.instructables.com/id/Using-Wax-to-Waterproof-3D-Prints/))
