@@ -39,12 +39,12 @@ WARNING: OUT OF DATE <br/>
 WARNING: THIS SECTION UNFINISHED  
 
 ## CAD  
-Isomeric View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmISO.JPG" width="500">  
+Isometric View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmISO.JPG" width="500">  
 Side View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmSIDE.JPG" width="500">  
 Top View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmTOP.JPG" width="500">   
  
 Electronics Board Top View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1BoardIsoTOP.JPG" width="400">  
-Electroncis Board Bottom View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1BoardIsoBOTTOM.JPG" width="400">  
+Electronics Board Bottom View <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1BoardIsoBOTTOM.JPG" width="400">  
 
 
 *This Github Wiki Page Under Construction* <br/>
