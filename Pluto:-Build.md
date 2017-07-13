@@ -21,6 +21,8 @@ WARNING: OUT OF DATE <br/>
 - 3X 10K Resistor ([reference](https://www.sparkfun.com/products/8374))
 - 3X 100K Resistor ([reference](https://www.amazon.com/Projects-100k-Resistors-Choose-Quantity/dp/B071L6BDJV))
 - 3X 1N4007 Diode ([reference](http://www.mouser.com/ds/2/149/1N4007-888322.pdf))
+- 1X Mini Reed Switch ([reference](https://www.elegoo.com/product/elegoo-37-in-1-sensor-module-kit/#prettyPhoto))
+- 1X Standard Magnet
 - WARNING: UNFINISHED
 ## Process
 1. Print 1X triple pass-through end cap & 1X sealed end cap (insert picture here)
