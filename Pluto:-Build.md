@@ -9,7 +9,10 @@ This wiki page documents the build process for Pluto, a small ROV built as an ex
 ## Diagrams
 Wiring Diagrams made using Fritzing software ([reference](http://fritzing.org/download/?donation=0)) <br/>
 WARNING: OUT OF DATE <br/>
-![Minisub Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
+![Pluto Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
+
+#### Motor Controller Board Diagram
+<img src="https://github.com/olinrobotics/orcas/blob/master/pluto/images/170719_MotorDriverDiagram.png" width="400">
 
 ## Parts List
 - 1X Arduino Uno ([reference](https://store.arduino.cc/usa/arduino-uno-rev3))
