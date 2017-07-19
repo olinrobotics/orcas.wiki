@@ -11,7 +11,7 @@ Wiring Diagrams made using Fritzing software ([reference](http://fritzing.org/do
 WARNING: OUT OF DATE <br/>
 ![Pluto Wiring Diagram](https://github.com/olinrobotics/orcas/blob/master/images/170630_MiniSub_Diagram.jpg)
 
-#### Motor Controller Board Diagram
+### Motor Controller Board Diagram
 <img src="https://github.com/olinrobotics/orcas/blob/master/pluto/images/170719_MotorDriverDiagram.png" width="400">
 
 ## Parts List
