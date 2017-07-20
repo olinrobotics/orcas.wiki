@@ -10,6 +10,7 @@ If you want to see the statuses of the platforms, visit the Water Vehicles tab o
 - **Troubleshooting**: A page detailing a possible structure for troubleshooting, as well as bug fixes for problems encountered by the team so far. ([documentation](https://github.com/olinrobotics/orcas/wiki/Troubleshooting))
 - **Design**: Pages detailing design principles, practices, and ideas for designing and building submersibles. ([ideas](https://github.com/olinrobotics/orcas/wiki/Sub-Design-Ideas)) ([instructions](https://github.com/olinrobotics/orcas/wiki/How-to-Design-and-Build-a-Robosub))
 - **Documenting**: A page detailing documentation structure and providing useful information on Markdown. ([documentation](https://github.com/olinrobotics/orcas/wiki/Documentation-Instructions))
+- **Soldering**: A good intro to soldering tutorial for a brush-up on technique. ([link](https://learn.adafruit.com/lets-put-leds-in-things/soldering))
 2. **Platforms**
 - **Remus 100**: A research-grade submersible currently undergoing construction. ([reference](https://www.km.kongsberg.com/ks/web/nokbg0240.nsf/AllWeb/D241A2C835DF40B0C12574AB003EA6AB?OpenDocument)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Remus-100:-Overview))
 - **Sandwich Sub**: An ROV prototyping platform built as a proof of concept during the 2016-2017 school year. ([documentation](https://github.com/olinrobotics/orcas/wiki/Sandwich-Sub:-Overview))
@@ -24,4 +25,4 @@ If you want to see the statuses of the platforms, visit the Water Vehicles tab o
 - **Arduino Teensy 3.6**: A powerful Arduino microcontroller capable of running ROS, used for more OAK-compatible sub brains. ([reference](https://www.pjrc.com/teensy/))
 - **RCABS Ballast System**: A pump-and-valve system for controlling the operating depth of a submersible. ([reference](http://www.subcommittee.com/rcss-rcabs.html)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Electronics:-RCABS-Ballast-System))
 
-*Connor Novak last edited on 07/08/17.*
+*Connor Novak last edited on 07/20/17.*
