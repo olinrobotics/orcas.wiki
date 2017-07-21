@@ -9,7 +9,7 @@ Neptune is an AUV/ROV built to operate using Olin's Autonomous Kore brain archit
 ## Process   
 _July 20, 2017_    
 We wanted to test our design for the electronics board, battery board, and their respective carriages to ensure that the CAD design was practical. Also, we wanted to test out different tolerances to see how close we could tolerance fitting pieces for rapid prototyping.  
-<img src="https://github.com/olinrobotics/orcas/blob/master/images/Neptune_boardInCarriage.JPG" width="600">   
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/Neptune_boardInCarriage.JPG" width="400">   
 We fabricated and assembled prototypes of the electronics boards and carriages with laser cut plywood pieces.         
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/01_Boards%20and%20Carriages.jpg" width="600">  
 Each board assembly fits inside it's respective carriages. The tolerances between the rails and connection pieces need to be taken in so that the board doesn't have as much give within the carriage in the up-and-down direction. Additionally, future versions of this assembly will have acrylic carriages and end pieces (cross section with spiral cut out). This will reduce the friction when sliding along the rails.  
