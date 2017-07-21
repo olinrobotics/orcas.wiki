@@ -17,7 +17,9 @@ Each board assembly fits inside it's respective carriages. The tolerances betwee
 The two assemblies in this design are the carriage and the electronics board. The carriage is made to sit inside the tube, flush with the endcap. The electonics board is then able to slide into the carriage while the endcap is still in place. This allows us to avoid removing the endcap and breaking the O-ring seal each time we want to access the battery or electronics.       
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/03_Carriage%20With%20Endcap.jpg" width="210">
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/04_Board%20Partially%20In%20Tube.jpg" width="180">
-<img src="https://github.com/olinrobotics/orcas/blob/master/images/05_Board%20In%20Tube.jpg" width="180">
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/05_Board%20In%20Tube.jpg" width="180">  
+
+_Last edited by Christina Segar on 7/21/17_
 
 
 
