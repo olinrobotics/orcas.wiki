@@ -18,6 +18,8 @@ Neptune is an AUV/ROV built to operate using Olin's Autonomous Kore brain archit
 - Bar30 Pressure Sensor ([reference](http://www.bluerobotics.com/store/electronics/bar30-sensor-r1/))
 - BMP280 Pressure Sensor ([reference](https://www.adafruit.com/product/2651?gclid=CjwKCAjwtdbLBRALEiwAm8pA5eJRyy6TiUO8PQaa5i5BJ700j7uhsOFkPver_eLH_6B1CzgdOcJr1xoCZ2YQAvD_BwE))
 - 2X7 Roboclaw Motor Controller ([reference](http://www.ionmc.com/Roboclaw-2x7A-Motor-Controller_p_13.html))
+- **VAC-100 Vacuum/Compressor Pump**: (1x) ([reference](http://www.focalflux.com/products.html))
+- **Pneumatic Solenoid Valve**: (2) ([reference](http://www.skycraftsurplus.com/12vdcpneumaticsolenoidvalve-1.aspx))
 ## Design  
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/Neptune_ISO-02.JPG" width="600">  
 
