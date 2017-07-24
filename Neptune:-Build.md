@@ -2,7 +2,22 @@
 Neptune is an AUV/ROV built to operate using Olin's Autonomous Kore brain architecture.
 
 ## Parts  
-
+- Teensie 3.6 ([reference](https://www.pjrc.com/teensy/))
+- Odroid XU4 ([reference](http://www.hardkernel.com/main/products/prdt_info.php))
+- PCM S 9 Channel 72MHz Receiver ([reference](https://www.rcgroups.com/forums/showthread.php?2783564-PCM-S-9-Channel-Ner-649S-72MHZ-Receiver-Jr)) ([reference](http://www.ebay.com/itm/JR-9CH-NER-649S-SPCM-ABC-72Mhz-RECEIVER-CRYSTAL-50-INCLUDED-/162572453061?hash=item25da12c4c5:g:gH4AAOSwzLlXgpJf))
+- BlueRobotics T200 Thruster (3) ([reference](http://www.bluerobotics.com/store/thrusters/t200-thruster/))
+- 30A ESC (3) ([reference](http://www.bluerobotics.com/store/thrusters/besc30-r2/))
+- MPU-6050 Accelerometer ([reference](https://playground.arduino.cc/Main/MPU-6050))
+- HOYA Water Sensor Module ([reference](http://www.fecegypt.com/uploads/dataSheet/1480850810_water.pdf))
+- 1X L78S09CV Voltage Regulator ([reference](http://www.mouser.com/ProductDetail/STMicroelectronics/L78S09CV/?qs=QRsLLuHQazCCdYrl%252bmPkLQ%3D%3D))
+- NiMH Battery (2) ([reference](https://traxxas.com/products/parts/batteries/idpowercellbatteries/nimh/2925X-6C-flat-2/3a-1200mAh))
+- Hall-Effect Sensor Module ([reference](https://vetco.net/products/hall-effect-sensor-module-for-arduino?gclid=CjwKCAjwtdbLBRALEiwAm8pA5RxnB3K92l0CWvJL5sMZRsp2C5qW00KGI4_qBxDX2K2wf_LrGuY30xoCX1kQAvD_BwE))
+- Indicator LED
+- Running LED & Resistor
+- Power Distribution Bus (2) ([reference](https://www.adafruit.com/product/737))
+- Bar30 Pressure Sensor ([reference](http://www.bluerobotics.com/store/electronics/bar30-sensor-r1/))
+- BMP280 Pressure Sensor ([reference](https://www.adafruit.com/product/2651?gclid=CjwKCAjwtdbLBRALEiwAm8pA5eJRyy6TiUO8PQaa5i5BJ700j7uhsOFkPver_eLH_6B1CzgdOcJr1xoCZ2YQAvD_BwE))
+- 2X7 Roboclaw Motor Controller ([reference](http://www.ionmc.com/Roboclaw-2x7A-Motor-Controller_p_13.html))
 ## Design  
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/Neptune_ISO-02.JPG" width="600">  
 
@@ -19,7 +34,7 @@ The two assemblies in this design are the carriage and the electronics board. Th
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/04_Board%20Partially%20In%20Tube.jpg" width="180">
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/05_Board%20In%20Tube.jpg" width="180">  
 
-_Last edited by Christina Segar on 7/21/17_
-
+_Christina Segar last edited on 7/21/17_ <br/>
+*Connor Novak last edited on 07/24/17* <br/>
 
 
