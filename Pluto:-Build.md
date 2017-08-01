@@ -42,21 +42,23 @@ WARNING: OUT OF DATE <br/>
 WARNING: THIS SECTION UNFINISHED  
 
 ## CAD  
-<img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmISO.JPG" width="500">  
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/ISOsmallTube0801.JPG" width="500">  
+    
+Isometric View  
+  <img src="https://github.com/olinrobotics/orcas/blob/master/images/SIDEsmallTube0801.JPG" width="500">  
+Side View   
+  <img src="https://github.com/olinrobotics/orcas/blob/master/images/TOPsmallTube0801.JPG" width="500">  
+Top View  
   
-  Isometric View  
-  <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmSIDE.JPG" width="500">  
+     
+  <img src="https://github.com/olinrobotics/orcas/blob/master/images/TOPsmallTubeElectronicsBoard0801.JPG" width="400"> 
+ 
+Electronics Board Top View  
   
-  Side View  
-  <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1AssmTOP.JPG" width="500">  
    
-  Top View   
-  <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1BoardIsoTOP.JPG" width="400">  
-  
-  Electronics Board Top View   
-  <img src="https://github.com/olinrobotics/orcas/blob/master/images/PlutoV1BoardIsoBOTTOM.JPG" width="400">  
-  
-  Electronics Board Bottom View      
+  <img src="https://github.com/olinrobotics/orcas/blob/master/images/BOTTOMsmallTubeElectronicsBoard0801.JPG" width="400"> 
+ 
+Electronics Board Bottom View      
 
 *This Github Wiki Page Under Construction* <br/>
-*Christina Segar last edited on 07/31/17* <br/>
+*Christina Segar last edited on 08/01/17* <br/>
