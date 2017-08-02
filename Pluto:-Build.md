@@ -65,4 +65,5 @@ Electronics Board Bottom View
    
 
 *This Github Wiki Page Under Construction* <br/>
+*Connor Novak last edited on 07/19/17* <br/>
 *Christina Segar last edited on 08/02/17* <br/>
