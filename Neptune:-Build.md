@@ -1,5 +1,5 @@
 ## Overview
-Neptune is an AUV/ROV built to operate using Olin's Autonomous Kore brain architecture.
+Neptune is an AUV/ROV built to operate using Olin's Autonomous Kore brain architecture. It was designed and built by Connor Novak and Christina Segar during summer '17 as an experiment in creating a standardized [RCABS ballast system](https://github.com/olinrobotics/orcas/wiki/Ballast-Systems) submarine.
 
 ## Parts  
 - Teensie 3.6 ([reference](https://www.pjrc.com/teensy/))
@@ -20,10 +20,17 @@ Neptune is an AUV/ROV built to operate using Olin's Autonomous Kore brain archit
 - 2X7 Roboclaw Motor Controller ([reference](http://www.ionmc.com/Roboclaw-2x7A-Motor-Controller_p_13.html))
 - **VAC-100 Vacuum/Compressor Pump**: (1x) ([reference](http://www.focalflux.com/products.html))
 - **Pneumatic Solenoid Valve**: (2) ([reference](http://www.skycraftsurplus.com/12vdcpneumaticsolenoidvalve-1.aspx))
-## Design  
-<img src="https://github.com/olinrobotics/orcas/blob/master/images/Neptune_ISO-02.JPG" width="600">  
 
 ## Process   
+
+## Design  
+Neptune is 4.5 inches in outer diameter and just over 2 feet in length. This size is intended to be the standardized AUV size for Olin submersibles. The sub implements an RCABS ballast system causing the tube to be separated into three compartments -- two dry and one wet. The middle tube is sealed off from the two adjacent tubes and floods with water when Neptune is submerged. An air bladder is inflated to push water out of this chamber in order to raise/lower the sub. 
+ 
+The two side tubes house the electronics for Neptune's system (parts listed above). Because the electronics need to be accessible, we designed trays that can slide into tracks fixtured inside the tube. The electronics trays themselves needed to be small enough to fit inside the 3.5 inch inner diameter of the endcaps so that these don't have to be removed each time the electronics needed to be accessed. Instead, only the acrylic end cap needs to be unscrewed in order to slide out the electronics trays.  
+
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/0802exteriorThrusters.JPG" width="600">  
+<img src="https://github.com/olinrobotics/orcas/blob/master/images/0802basicEnclosure.JPG" width="600">   
+
 _July 20, 2017_    
 We wanted to test our design for the electronics board, battery board, and their respective carriages to ensure that the CAD design was practical. Also, we wanted to test out different tolerances to see how close we could tolerance fitting pieces for rapid prototyping.  
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/Neptune_boardInCarriage.JPG" width="400">   
@@ -35,8 +42,8 @@ The two assemblies in this design are the carriage and the electronics board. Th
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/03_Carriage%20With%20Endcap.jpg" width="210">
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/04_Board%20Partially%20In%20Tube.jpg" width="180">
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/05_Board%20In%20Tube.jpg" width="180">  
-
-_Christina Segar last edited on 7/21/17_ <br/>
+  
+_Christina Segar last edited on 08/02/17_ <br/>
 *Connor Novak last edited on 07/24/17* <br/>
 
 
