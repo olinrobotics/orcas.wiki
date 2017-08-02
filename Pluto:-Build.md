@@ -1,5 +1,5 @@
 ## Overview
-This wiki page documents the build process for Pluto, a small ROV built as an experiment by Connor Novak and Christina Segar during summer '17. Pluto is meant to test methods of RC control of submersibles, as well as quick prototyping methods for sealing hulls.
+This wiki page documents the build process for Pluto, a small ROV built as an experiment by Connor Novak and Christina Segar during summer '17. Pluto is meant to test methods of RC control of submersibles, as well as quick prototyping methods for sealing hulls and creating modular attachment methods.
 
 ## Sources
 - **Sparkfun Article**: Overview of controlling arduinos with RC transmitters ([link](https://www.sparkfun.com/tutorials/348))
@@ -41,7 +41,9 @@ WARNING: OUT OF DATE <br/>
 9. Connect SIG pin from each receiver channel to Arduino PWM digital port (insert picture here)
 WARNING: THIS SECTION UNFINISHED  
 
-## CAD  
+## Design  
+Pluto is a miniature submarine at 2.5 inches in outer diameter and only 10 inches long. We wanted to test rapid prototyping techniques to create custom fixtures for tube sealing and motor mounting that could easily be scaled up for bigger subs. The pieces that clamp onto the middle of the tube are modular and allow for different motor mounting configurations to fit the needs of any particular sub. The clamps on either end of the tube function to hold the end cap firmly in place, and can also hold an attachment such as the weight balancing system on Pluto comprised of a long threaded rod and several heavy nuts that serve to offset weight as necessary. Pluto's design had to meet the constraints of both being absolutely water-tight to protect the electronics inside the tube as well as fitting all the necessary component within a small space.  
+ 
 <img src="https://github.com/olinrobotics/orcas/blob/master/images/ISOsmallTube0801.JPG" width="500">  
     
 Isometric View  
@@ -50,6 +52,7 @@ Side View
   <img src="https://github.com/olinrobotics/orcas/blob/master/images/TOPsmallTube0801.JPG" width="500">  
 Top View  
   
+Pluto's electronics board was created in order to keep all of the components tightly packed into the tube while still allowing them to be easily accessible for maintenance and modifications.   
      
   <img src="https://github.com/olinrobotics/orcas/blob/master/images/TOPsmallTubeElectronicsBoard0801.JPG" width="400"> 
  
@@ -58,7 +61,8 @@ Electronics Board Top View
    
   <img src="https://github.com/olinrobotics/orcas/blob/master/images/BOTTOMsmallTubeElectronicsBoard0801.JPG" width="400"> 
  
-Electronics Board Bottom View      
+Electronics Board Bottom View  
+   
 
 *This Github Wiki Page Under Construction* <br/>
-*Christina Segar last edited on 08/01/17* <br/>
+*Christina Segar last edited on 08/02/17* <br/>
