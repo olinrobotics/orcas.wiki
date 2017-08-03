@@ -6,7 +6,7 @@ Create a new page using the green "New Page" button in the upper right of every 
 2. **Choose Title** <br/>
 Title your page with the appropriate sub-heading and piece of information (i.e. Electronics: Flashing Pixhawk with Ardusub). If you are unsure of a sub-heading, see the [Table of Contents](https://github.com/olinrobotics/orcas/wiki#table-of-contents) on the [Home page](https://github.com/olinrobotics/orcas/wiki).
 3. **Write Documentation** </br>
-Detail the steps you took such that someone with no prior experience can follow them (See the toolbar when writing for how to properly use Markdown). Check out the reference link for some useful Markdown basics. ([reference](http://rmarkdown.rstudio.com/authoring_basics.html))
+Detail the steps you took such that someone with no prior experience can follow them (See the toolbar when writing for how to properly use Markdown). Check out the reference links for some useful Markdown basics. ([reference](http://rmarkdown.rstudio.com/authoring_basics.html)) ([reference](https://guides.github.com/features/mastering-markdown/))
 4. **Add Links** </br>
 If you found any online documents helpful, link them using the link button in the Markdown toolbar. If you referenced any other pages of this or other Wikis, include a link to the page by copying and linking the URL of the page. If you want to link to a heading on the page, click the link icon that shows up when you mouse over the heading on the respective page and copy the resulting URL.
 5. **Add Images** <br/>
