@@ -15,7 +15,9 @@ If you want to see the statuses of the platforms, visit the Water Vehicles tab o
 - **Remus 100**: A research-grade submersible currently undergoing construction. ([reference](https://www.km.kongsberg.com/ks/web/nokbg0240.nsf/AllWeb/D241A2C835DF40B0C12574AB003EA6AB?OpenDocument)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Remus-100:-Overview))
 - **Sandwich Sub**: An ROV prototyping platform built as a proof of concept during the 2016-2017 school year. ([documentation](https://github.com/olinrobotics/orcas/wiki/Sandwich-Sub:-Overview))
 - **Pluto**: A small ROV platform for basic electronics built during the 2017 summer. ([documentation](https://github.com/olinrobotics/orcas/wiki/Pluto:-Build))
-- **Mercury**: A small ROV/AUV test platform for full implementation of OAK design structure. ([documentation](https://github.com/olinrobotics/orcas/wiki/Mercury:-Build))
+- **Mercury**: A theoretical small ROV/AUV test platform for full implementation of OAK design structure. ([documentation](https://github.com/olinrobotics/orcas/wiki/Mercury:-Build))
+- **Neptune**: 
+- **Uranus**: A planet ([reference](https://en.wikipedia.org/wiki/Uranus))
 3. **Software**
 4. **Electronics**
 - **LPB Poolcam**: A camera suspended above the testing pool in the Large Project Building. ([reference](https://www.ptgrey.com/blackfly-23-mp-color-gige-vision-poe-sony-imx136-camera)) ([documentation](https://github.com/olinrobotics/orcas/wiki/Electronics:-LPB-Poolcam))
