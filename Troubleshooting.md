@@ -111,5 +111,5 @@ Once you have found a solution, create a solution header and describe the proces
   - Result 19: Validated that camera data was coming in when cord plugged in, not when cord unplugged; Same as Result 1
   - Test 20: Disabled firewall using `sudo ufw status` to check it, and `sudo ufw disable`
   - Result 20: Camera showed up in FlyCap Software
-#### - Solution 3: Turn off firewall and refresh connection
+#### - Solution 3: Using image below, add specified ethernet connection for camera. Then, turn off firewall and refresh connection
 *Connor Novak last edited on 07/04/17* <br/>
