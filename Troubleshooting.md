@@ -1,3 +1,18 @@
+## Overview
+This troubleshooting page holds error logs, common error solutions, and error documentation instructions for orcas. If you are having trouble with an error, follow this debugging process and document the results in the Error Log towards the end of this page. Instructions are below.
+
+## How to Troubleshoot
+There are many methods of troubleshooting, and most people have different processes that they go about when they encounter a problem. The following is a singular method that encourages more explicit testing and documentation of errors and resolutions, as well as the steps taken to solve the problems.
+#### 1. Start a new Error.
+
+If your error is not featured on this troubleshooting page, start a new Error Log entry with the next numerical entry available in the Log below. It is useful to do this on paper so that you can run through tests quickly, then transfer the log to the computer once you have time or have found a resolution to the issue.
+#### 2. Document each Test
+Each time you try something out, document what you changed for the test and what behavior you were looking for (e.g. printed the counter variable; checked if var was skipping numbers)
+#### 3. Document a Result for each Test
+After you run the test, document the results (e.g. counter variable stayed at 4.67; did not change). Your document should alternate Test and Result until you find a resolution to the problem.
+#### 4. Document a Solution
+Once you have found a solution, create a solution header and describe the process you would take to most efficiently implement the solution if the problem happens again (e.g. replace ESC); Include any speculation as to why the problem took place and why the proposed solution fixes it, if applicable.
+
 ## List of Known Errors & Solutions:
 1. T200 thruster not running or running erratically when using Sample Code
   * Check battery voltage
@@ -18,20 +33,6 @@ AUX2 SW FM1
    * Toggle the AUX2 switch into different modes until the beeping stops. This is a safety feature ([reference](https://www.rcgroups.com/forums/showthread.php?632604-JR-9303-SW-WARNING-%21-error-locking-up-radio))
 5. Arduino hooked up to receiver not reading all controls from transmitter
    * Make sure to use digital pins with a `~` next to them; these are PWM ports, with the added functionality of PWM control ([reference](https://electronics.stackexchange.com/questions/67116/why-do-some-pins-have-signs-next-to-their-numbers))
-#### 3. TODO Add XBee Radio errors and troubleshooting here
-
-## How to Troubleshoot
-There are many methods of troubleshooting, and most people have different processes that they go about when they encounter a problem. The following is a singular method that encourages more explicit testing and documentation of errors and resolutions, as well as the steps taken to solve the problems.
-#### 1. Start a new Error.
-
-If your error is not featured on this troubleshooting page, start a new Error Log entry with the next numerical entry available in the Log below. It is useful to do this on paper so that you can run through tests quickly, then transfer the log to the computer once you have time or have found a resolution to the issue.
-#### 2. Document each Test
-Each time you try something out, document what you changed for the test and what behavior you were looking for (e.g. printed the counter variable; checked if var was skipping numbers)
-#### 3. Document a Result for each Test
-After you run the test, document the results (e.g. counter variable stayed at 4.67; did not change). Your document should alternate Test and Result until you find a resolution to the problem.
-#### 4. Document a Solution
-Once you have found a solution, create a solution header and describe the process you would take to most efficiently implement the solution if the problem happens again (e.g. replace ESC); Include any speculation as to why the problem took place and why the proposed solution fixes it, if applicable.
-
 
 ## Error Log:
 #### - Error 1: BlueRobotics T200 Thruster not turning on w/ sample code
@@ -112,4 +113,5 @@ Once you have found a solution, create a solution header and describe the proces
   - Test 20: Disabled firewall using `sudo ufw status` to check it, and `sudo ufw disable`
   - Result 20: Camera showed up in FlyCap Software
 #### - Solution 3: Using image below, add specified ethernet connection for camera. Then, turn off firewall and refresh connection
-*Connor Novak last edited on 07/04/17* <br/>
+
+*Connor Novak last edited on 10/03/17* <br/>
