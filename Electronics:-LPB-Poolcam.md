@@ -42,7 +42,7 @@ The LPB Poolcam is a [Point Grey Blackfly camera](https://www.ptgrey.com/blackfl
 * Run your code which uses the camera
 ## Recording a bag file for later use
 * Connect to the camera and run `roscore` in a terminal
-* Run `rosbag record -O myfile.bag` in a terminal
+* Run `rosbag record -a -O myfile.bag` in a terminal
 * Hit ctrl and c to quit after you have made a long enough recording for your needs
 * To playback run `rosbag play myfile.bag` in a terminal to play the recording (to do this you must have roscore running but you do not need to be connected to the camera to playback a bag file).
 ## Images
