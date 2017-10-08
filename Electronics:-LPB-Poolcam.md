@@ -40,6 +40,11 @@ The LPB Poolcam is a [Point Grey Blackfly camera](https://www.ptgrey.com/blackfl
 * Use the serial number you should see from the above step in place of 'serial' to run camera: `roslaunch pointgrey_camera_driver camera.launch serial:='serial'`
 * To see what you want to subscribe to check: `rostopic list`
 * Run your code which uses the camera
+## Recording a bag file for later use
+* Connect to the camera and run `roscore` in a terminal
+* Run `rosbag record -O myfile.bag` in a terminal
+* Hit ctrl and c to quit after you have made a long enough recording for your needs
+* To playback `rosbag play myfile.bag` to play the recording (to do this you must have roscore running but you do not need to be connected to the camera to playback a bag file).
 ## Images
 ![View of Poolcam info label](https://github.com/olinrobotics/orcas/blob/master/images/170623_Poolcam1.jpg)
 ![View of Poolcam ports](https://github.com/olinrobotics/orcas/blob/master/images/170623_Poolcam2.jpg)
