@@ -38,6 +38,12 @@
 
 [Documentation](https://www.digi.com/resources/documentation/digidocs/90001458-13/default.htm#concept/c_90001458-13_start.htm%3FTocPath%3D_____1) on XCTU
 
+### Wireless Upload
+##### Resources:
+- Rob Faludi Programming Arduino Wirelessly ([link](https://www.faludi.com/itp_coursework/meshnetworking/XBee/XBee_program_Arduino_wireless.html))
+- Arduino Wireless Programming w/ XBee Instructable ([link](http://www.instructables.com/id/Arduino-Wireless-Programming-with-XBee-Series-1-or/))
+
+
 ### Troubleshooting:
 * [Common XBee Mistakes](https://www.faludi.com/projects/common-xbee-mistakes/) - A list of possible bugs by some guy named Faludi
 * [Topic: XBee Pro Constantly Streaming Data](http://forum.arduino.cc/index.php?topic=239485.15) - A forum topic about an issue with XBee Pros
