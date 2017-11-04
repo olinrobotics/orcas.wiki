@@ -9,17 +9,17 @@
 
 ### Software:
 
-### Arduino Side:
+##### Arduino Side:
 * Followed these instructions: [XBee Shield Hookup Guide](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
 * If constantly recieving data through serial monitor, see Troubleshooting
 * If using Arduino Uno, unplug, remove XBee Shield, download code, then unplug and re-install XBee Shield before running code.
 
-### Computer Side:
-* Download [XTCU Software](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu#productsupport-utilities)
-* Mark file as executable with command `chmod +x (file-name.run)`
-* Run executable with command `sudo ./(file-name.run)` (Note: This WILL throw an error! Continue to the next step anyway.)
-* Open application through Desktop with command `sudo ./XCTU.desktop`
-* Follow these instructions: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
+##### Computer Side:
+1. Download [XTCU Software](https://www.digi.com/products/xbee-rf-solutions/xctu-software/xctu#productsupport-utilities)
+2. Mark file as executable with command `chmod +x (file-name.run)`
+3. Run executable with command `sudo ./(file-name.run)` (Note: This WILL throw an error! Continue to the next step anyway.)
+4. Open application through Desktop with command `sudo ./XCTU.desktop`
+5. Follow these instructions: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
 * Radios on Not-the-Remus set to configuration:
   * Radio 1:
     * PAN ID: E4
@@ -47,4 +47,5 @@
 * [UART](https://learn.sparkfun.com/tutorials/serial-communication/uarts): Universal Asynchronous Reciever/Transmitter
 * 
 
-*This page under construction. Last edited by [Connor Novak](https://github.com/ConnorNovak) on May 2, 2017*
+*This page under construction.*</br>
+*Connor Novak last edited 17/11/04*<br/>
