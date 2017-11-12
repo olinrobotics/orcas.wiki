@@ -1,0 +1,3 @@
+#Skipjack Submarine from the Nautilus Dry-docks
+
+There isn't a whole lot of documentation that exists about the skipjack model submarine. The model that we own is a 1/72 scale model, which puts it at about 42 inches in length. Unlike some RC subs, this model uses dive-planes to control the pitch of the sub. The reference website can be found [here](https://www.rc-submarine.com/product-page/revell-skipjack-starter-kit-in-1-72-scale). 
