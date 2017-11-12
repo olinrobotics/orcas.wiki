@@ -1,1 +1,3 @@
 There isn't a whole lot of documentation that exists about the Upholder model submarine. The model that we own is a 1/50 scale model, which puts it at about 55 inches in length. Unlike some RC subs, this model uses dive-planes to control the pitch of the sub. The reference website can be found [here](https://www.rc-submarine.com/copy-of-gallery) (you need to scroll down a bit to find the reference pictures). 
+
+![Here's a picture of the sub](https://static.wixstatic.com/media/856fdf_05d93f0121104b969c71203ba237b8d8.jpg/v1/fill/w_1101,h_619,al_c,q_90,usm_0.66_1.00_0.01/856fdf_05d93f0121104b969c71203ba237b8d8.webp)
