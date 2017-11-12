@@ -1,0 +1,3 @@
+There isn't a whole lot of documentation that exists about the skipjack model submarine. The model that we own is a 1/72 scale model, which puts it at about 42 inches in length. Unlike some RC subs, this model uses dive-planes to control the pitch of the sub. The reference website can be found [here](https://www.rc-submarine.com/product-page/revell-skipjack-starter-kit-in-1-72-scale). 
+
+![](https://static.wixstatic.com/media/856fdf_5131a7be9d654ab28eead9adeb78e01a~mv2.jpg/v1/fill/w_925,h_617,q_85,usm_0.66_1.00_0.01/856fdf_5131a7be9d654ab28eead9adeb78e01a~mv2.jpg)
