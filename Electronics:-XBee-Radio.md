@@ -19,6 +19,7 @@
 2. Mark file as executable with command `chmod +x (file-name.run)`
 3. Run executable with command `sudo ./(file-name.run)` (Note: This WILL throw an error! Continue to the next step anyway.)
 4. Open application through Desktop with command `sudo ./XCTU.desktop`
+* Note: If this does not work for you, cd to `/opt/Digi` and try running the open application command there
 5. Follow these instructions: [Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/starting-with-x-ctu)
 * Radios on Not-the-Remus set to configuration:
   * Radio 1:
