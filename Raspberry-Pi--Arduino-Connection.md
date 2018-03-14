@@ -8,8 +8,8 @@ How to talk to Arduino through Raspberry Pi
 4)	The last command will print a long list of yellow /dev/ things. Now you plug in the Arduino and type the last command again ( `ls /dev/tty*`).
 5)	This time there will be 1 different entry. It will probably look like `/dev/ttyACM0` .This is the USB port that the Arduino is plugged into.
 6)	Now move to the python shell terminal and type:
-*`import serial`
-*`ser = serial.Serial(‘/dev/ttyACM0’, 9600)`
+* `import serial`
+* `ser = serial.Serial(‘/dev/ttyACM0’, 9600)`
 	I’m pretty sure this creates a ‘serial’ link between the terminal and the shell terminal, and the Arduino terminal we open next.
 7)	Now that everything is set up, go to the applications menu again, click the programming tab and then click Arduino. It should have the standard green and white infinity sign next to it. This is where you enter all of the Arduino code you want to use.
 
