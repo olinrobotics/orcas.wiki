@@ -4,6 +4,7 @@ How to talk to Arduino through Raspberry Pi
 3)	In the raspberry pi terminal type:
 ```
 sudo apt-get update
+sudo apt-get upgrade
 sudo apt-get install arduino
 ls /dev/tty*
 ```
