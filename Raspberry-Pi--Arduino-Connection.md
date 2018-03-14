@@ -2,9 +2,9 @@ How to talk to Arduino through Raspberry Pi
 1)	Connect power, HDMI cord, Ethernet cord, mouse, and keyboard to Raspberry Pi, leave off the Arduino USB for now.
 2)	When desktop screen opens, click the terminal tab in the upper left corner, then click the applications menu (top left corner), click programming, then click python 3. This will open the raspberry pi terminal and the python shell terminal.
 3)	In the raspberry pi terminal type:
-`sudo apt-get update`
-`sudo apt-get install arduino`
-`ls /dev/tty*`
+* `sudo apt-get update`
+* `sudo apt-get install arduino`
+* `ls /dev/tty*`
 4)	The last command will print a long list of yellow /dev/ things. Now you plug in the Arduino and type the last command again ( `ls /dev/tty*`).
 5)	This time there will be 1 different entry. It will probably look like `/dev/ttyACM0` .This is the USB port that the Arduino is plugged into.
 6)	Now move to the python shell terminal and type:
