@@ -15,6 +15,7 @@ ser = serial.Serial(‘/dev/ttyACM0’, 9600)
 ```
 
 I’m pretty sure this creates a ‘serial’ link between the terminal and the shell terminal, and the Arduino terminal we open next.
+
 7)	Now that everything is set up, go to the applications menu again, click the programming tab and then click Arduino. It should have the standard green and white infinity sign next to it. This is where you enter all of the Arduino code you want to use.
 
 For example: plug the 3 wire LED into ground, 5V (both on left side ports), and one of the numbered ports, let’s say 3 (these are the right side ports). Then try the code:
